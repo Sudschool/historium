@@ -1,0 +1,2184 @@
+{
+  "12-01": [
+    {
+      "id": "jnsm-8fc7e840624652942039",
+      "year": 1135,
+      "event": "Початок англійської Анархії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1201Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1201Q/"
+      ]
+    },
+    {
+      "id": "jnsm-5f5e83eb43db36d911f4",
+      "year": 1147,
+      "event": "Другий хрестовий похід",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1201N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1201N/"
+      ]
+    },
+    {
+      "id": "uinp-2cd7aafae0bb80e224a8",
+      "year": 1894,
+      "event": "народився Юліан Головінський, діяч УВО та ОУН",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/1/den-narodzhennya-yuliana-golovinskogo",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/1/den-narodzhennya-yuliana-golovinskogo"
+      ]
+    },
+    {
+      "id": "uinp-8f2f4786b9150c3ebe1a",
+      "year": 1918,
+      "event": "підписання передвступного договору у м. Фастів",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/1/1918-pidpysannya-peredvstupnogo-dogovoru-u-m-fastiv",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/1/1918-pidpysannya-peredvstupnogo-dogovoru-u-m-fastiv"
+      ]
+    },
+    {
+      "id": "jnsm-373f36336e0106ee1799",
+      "year": 1934,
+      "event": "Убивство Сергія Кірова",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1201P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1201P/"
+      ]
+    },
+    {
+      "id": "jnsm-6f5f6d87877052b258f5",
+      "year": 1991,
+      "event": "Референдум про незалежність України",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1201M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1201M/"
+      ]
+    },
+    {
+      "id": "uinp-06f4cb98e1b378e11c7a",
+      "year": 1991,
+      "event": "Всеукраїнський референдум та вибори Президента України",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/1/1991-vseukrayinskyy-referendum-ta-vybory-prezydenta-ukrayiny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/1/1991-vseukrayinskyy-referendum-ta-vybory-prezydenta-ukrayiny"
+      ]
+    },
+    {
+      "id": "uinp-1a511575e5efd99aacef",
+      "year": 2013,
+      "event": "початок масових протестів у Києві",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/1/2013-pochatok-masovyh-protestiv-u-kyyevi",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/1/2013-pochatok-masovyh-protestiv-u-kyyevi"
+      ]
+    },
+    {
+      "id": "uinp-6e9ff4940f8af0ea7def",
+      "year": 2014,
+      "event": "помер дисидент Євген Сверстюк",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/1/2014-pomer-dysydent-yevgen-sverstyuk",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/1/2014-pomer-dysydent-yevgen-sverstyuk"
+      ]
+    }
+  ],
+  "12-02": [
+    {
+      "id": "jnsm-ca6c094d198599ee2c82",
+      "year": 1804,
+      "event": "Коронація імператора Наполеона Бонапарта",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1202M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1202M/"
+      ]
+    },
+    {
+      "id": "jnsm-eb8dc39fce8f3d67da54",
+      "year": 1805,
+      "event": "Битва під Аустерліцем",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1202N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1202N/"
+      ]
+    },
+    {
+      "id": "jnsm-b8a46a1895f0694f1947",
+      "year": 1848,
+      "event": "Франц Йосиф — третій імператор Австрії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1202T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1202T/"
+      ]
+    },
+    {
+      "id": "jnsm-ff0f65446ad9763f7789",
+      "year": 1852,
+      "event": "Друга Французька імперія",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1202P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1202P/"
+      ]
+    },
+    {
+      "id": "uinp-59f47721cc5ed85318fa",
+      "year": 1890,
+      "event": "народився Олександр Шумський",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/2/narodyvsya-oleksandr-shumskyy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/2/narodyvsya-oleksandr-shumskyy"
+      ]
+    },
+    {
+      "id": "uinp-c065a664170daf8bbd90",
+      "year": 1958,
+      "event": "помер Олександр Греків, генерал-хорунжий Армії УНР",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/2/pomer-oleksandr-grekiv-general-horunzhyy-armiyi-unr",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/2/pomer-oleksandr-grekiv-general-horunzhyy-armiyi-unr"
+      ]
+    },
+    {
+      "id": "jnsm-3f3248ffec02d3b4c0ac",
+      "year": 1993,
+      "event": "Вбивство Пабло Ескобара",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1202Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1202Q/"
+      ]
+    }
+  ],
+  "12-03": [
+    {
+      "id": "uinp-301a5393f569de0a4a96",
+      "year": 1877,
+      "event": "народився Степан Рудницький",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/3/narodyvsya-stepan-rudnyckyy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/3/narodyvsya-stepan-rudnyckyy"
+      ]
+    },
+    {
+      "id": "jnsm-12dcec587b5e37c061a6",
+      "year": 1944,
+      "event": "Грецька Декемвріана",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1203N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1203N/"
+      ]
+    },
+    {
+      "id": "jnsm-a049610ecd51ea8c0633",
+      "year": 1967,
+      "event": "Перша у світі пересадка серця",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1203M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1203M/"
+      ]
+    },
+    {
+      "id": "jnsm-a6f752fc6bbb74b50c5d",
+      "year": 1984,
+      "event": "Бхопальська катастрофа",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1203P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1203P/"
+      ]
+    },
+    {
+      "id": "jnsm-02f86bfc30367cd1bdc3",
+      "year": 1992,
+      "event": "Перше SMS-повідомлення",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1203Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1203Q/"
+      ]
+    }
+  ],
+  "12-04": [
+    {
+      "id": "jnsm-ff5862b8d7c99c81d1e2",
+      "year": 771,
+      "event": "Карл, син Піпіна, — король франків",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1204N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1204N/"
+      ]
+    },
+    {
+      "id": "jnsm-3cdf71bbf9626484df54",
+      "year": 1674,
+      "event": "Заснування Чикаго",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1204P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1204P/"
+      ]
+    },
+    {
+      "id": "uinp-a128eccf21c8423e0b61",
+      "year": 1834,
+      "event": "при Київському університеті св. Володимира відкрито Педагогічний інститут",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/4/pry-kyyivskomu-universyteti-sv-volodymyra-vidkryto-pedagogichnyy-instytut",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/4/pry-kyyivskomu-universyteti-sv-volodymyra-vidkryto-pedagogichnyy-instytut"
+      ]
+    },
+    {
+      "id": "uinp-b617190fba08edbca0b5",
+      "year": 1930,
+      "event": "народився Микола Коц, засновник і голова Української Гельсінської Спілки на Волині",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/4/1930-narodyvsya-mykola-koc-zasnovnyk-i-golova-ukrayinskoyi-gelsinskoyi-spilky-na-volyni",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/4/1930-narodyvsya-mykola-koc-zasnovnyk-i-golova-ukrayinskoyi-gelsinskoyi-spilky-na-volyni"
+      ]
+    },
+    {
+      "id": "jnsm-5d6f34d4f762d8c4bbca",
+      "year": 1945,
+      "event": "Вступ США в ООН",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1204M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1204M/"
+      ]
+    },
+    {
+      "id": "jnsm-130319ae1c311f090956",
+      "year": 2007,
+      "event": "Арсеній Яценюк — голова парламенту",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1204Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1204Q/"
+      ]
+    }
+  ],
+  "12-05": [
+    {
+      "id": "uinp-bb28c1fbe56b01a9aac5",
+      "year": 1878,
+      "event": "народився Олександр Олесь",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/5/narodyvsya-oleksandr-oles",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/5/narodyvsya-oleksandr-oles"
+      ]
+    },
+    {
+      "id": "uinp-66c5fb141aa6e198a979",
+      "year": 1904,
+      "event": "народився художник Михайло Дерегус",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/5/1904-narodyvsya-hudozhnyk-myhaylo-deregus",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/5/1904-narodyvsya-hudozhnyk-myhaylo-deregus"
+      ]
+    },
+    {
+      "id": "uinp-042b9f65bcc396909f7f",
+      "year": 1931,
+      "event": "народився Григір Тютюнник, письменник",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/5/1931-narodyvsya-grygir-tyutyunnyk-pysmennyk",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/5/1931-narodyvsya-grygir-tyutyunnyk-pysmennyk"
+      ]
+    },
+    {
+      "id": "jnsm-d29f57605b4172df48cd",
+      "year": 1934,
+      "event": "«Велика чистка»",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1205T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1205T/"
+      ]
+    },
+    {
+      "id": "jnsm-3eda616a0ad0eddcf4e1",
+      "year": 1952,
+      "event": "Великий лондонський смог",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1205M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1205M/"
+      ]
+    },
+    {
+      "id": "jnsm-d2fa711d01196138adb2",
+      "year": 1991,
+      "event": "Леонід Кравчук — перший Президент України",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1205P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1205P/"
+      ]
+    },
+    {
+      "id": "jnsm-0d2bd7fa634906c31f9b",
+      "year": 1994,
+      "event": "Будапештський меморандум",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1205Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1205Q/"
+      ]
+    },
+    {
+      "id": "jnsm-e56f4341c15cd764102a",
+      "year": 2013,
+      "event": "Помер Нельсон Мандела",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1205N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1205N/"
+      ]
+    }
+  ],
+  "12-06": [
+    {
+      "id": "jnsm-42cfbf2ed703bbe5e949",
+      "year": 1240,
+      "event": "Облога Києва військами Батия",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1206N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1206N/"
+      ]
+    },
+    {
+      "id": "jnsm-80e0c0b0358db26228e0",
+      "year": 1917,
+      "event": "Найбільший вибух доатомної ери",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1206M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1206M/"
+      ]
+    },
+    {
+      "id": "jnsm-ee226c28574aeb3c0c7b",
+      "year": 1917,
+      "event": "Незалежність Фінляндії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1206P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1206P/"
+      ]
+    },
+    {
+      "id": "jnsm-abcd565ba8ecfef0fed7",
+      "year": 1919,
+      "event": "Зимовий похід Дієвої армії УНР",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1206Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1206Q/"
+      ]
+    },
+    {
+      "id": "uinp-e23beedf74eb3018c0a6",
+      "year": "Рік не зазначено",
+      "event": "Народився Микола Вороний",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/6/narodyvsya-mykola-voronyy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/6/narodyvsya-mykola-voronyy"
+      ]
+    }
+  ],
+  "12-07": [
+    {
+      "id": "jnsm-6e4f914140419e1fb261",
+      "year": -43,
+      "event": "Убивство Марка Тулія Цицерона",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1207P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1207P/"
+      ]
+    },
+    {
+      "id": "uinp-be9cc825401e73926e4d",
+      "year": 1900,
+      "event": "народилася Катерина Білокур, художниця",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/7/1900-narodylasya-kateryna-bilokur-hudozhnycya",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/7/1900-narodylasya-kateryna-bilokur-hudozhnycya"
+      ]
+    },
+    {
+      "id": "jnsm-0dd2e41b5702ac07c48f",
+      "year": 1941,
+      "event": "Атака на Перл-Харбор",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1207N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1207N/"
+      ]
+    },
+    {
+      "id": "jnsm-b7a06be19e7b14b670c4",
+      "year": 1988,
+      "event": "Спітакський землетрус",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1207Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1207Q/"
+      ]
+    },
+    {
+      "id": "jnsm-0376f29d8626f4bb49d3",
+      "year": 2017,
+      "event": "П'ятий «Золотий м'яч» Кріштіану Роналду",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1207M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1207M/"
+      ]
+    },
+    {
+      "id": "uinp-d2f6d0b38d5798d235ee",
+      "year": "Рік не зазначено",
+      "event": "Помер Михайло Вербицький",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/7/pomer-myhaylo-verbyckyy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/7/pomer-myhaylo-verbyckyy"
+      ]
+    }
+  ],
+  "12-08": [
+    {
+      "id": "uinp-ba8945c6f7a889568f16",
+      "year": 1864,
+      "event": "народився Йосип Пачоський, ботанік і еколог",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/8/1864-narodyvsya-yosyp-pachoskyy-botanik-i-ekolog",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/8/1864-narodyvsya-yosyp-pachoskyy-botanik-i-ekolog"
+      ]
+    },
+    {
+      "id": "jnsm-8909725757f4d85d4235",
+      "year": 1941,
+      "event": "Вступ США у Другу світову війну",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1208P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1208P/"
+      ]
+    },
+    {
+      "id": "jnsm-518d11be808909475091",
+      "year": 1949,
+      "event": "Китайська Республіка Тайвань",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1208N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1208N/"
+      ]
+    },
+    {
+      "id": "jnsm-1ec2e247ea8f8e49d278",
+      "year": 1980,
+      "event": "Убивство Джона Леннона",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1208M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1208M/"
+      ]
+    },
+    {
+      "id": "jnsm-f3a97316a3cd9b7d8517",
+      "year": 1991,
+      "event": "Біловезька угода Білорусії, Росії і України",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1208T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1208T/"
+      ]
+    },
+    {
+      "id": "jnsm-e9eadfb6f392316c4984",
+      "year": 2004,
+      "event": "Конституційна реформа Леоніда Кучми",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1208Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1208Q/"
+      ]
+    },
+    {
+      "id": "uinp-0d45b9b7bd47de5ae93c",
+      "year": 2013,
+      "event": "у Києві повалили пам'ятник Леніну на бульварі Шевченка",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/8/2013-u-kyyevi-povalyly-pamyatnyk-leninu-na-bulvari-shevchenka",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/8/2013-u-kyyevi-povalyly-pamyatnyk-leninu-na-bulvari-shevchenka"
+      ]
+    },
+    {
+      "id": "uinp-016ced17d4782fade76e",
+      "year": "Рік не зазначено",
+      "event": "Утворення товариства \"Просвіта\" у місті Львові",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/8/utvorennya-tovarystva-prosvita-u-misti-lvovi",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/8/utvorennya-tovarystva-prosvita-u-misti-lvovi"
+      ]
+    }
+  ],
+  "12-09": [
+    {
+      "id": "jnsm-0cb257d3c78652cbb27a",
+      "year": 1824,
+      "event": "Незалежність Нижнього Перу",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1209Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1209Q/"
+      ]
+    },
+    {
+      "id": "uinp-975eb31d2163b49e5282",
+      "year": 1863,
+      "event": "народився Борис Грінченко, письменник, педагог, громадський діяч",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/9/1863-narodyvsya-borys-grinchenko-pysmennyk-pedagog-gromadskyy-diyach",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/9/1863-narodyvsya-borys-grinchenko-pysmennyk-pedagog-gromadskyy-diyach"
+      ]
+    },
+    {
+      "id": "uinp-5fe178770ab92162520b",
+      "year": 1925,
+      "event": "народився Патріарх УПЦ КП Володимир (Романюк)",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/9/1925-narodyvsya-patriarh-upc-kp-volodymyr-romanyuk",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/9/1925-narodyvsya-patriarh-upc-kp-volodymyr-romanyuk"
+      ]
+    },
+    {
+      "id": "jnsm-624fa96ad13d208601f9",
+      "year": 1931,
+      "event": "Друга Іспанська Республіка",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1209N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1209N/"
+      ]
+    },
+    {
+      "id": "jnsm-f007c03514007b5e3bab",
+      "year": 1968,
+      "event": "Комп'ютерна миша Дугласа Енгельбарта",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1209P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1209P/"
+      ]
+    },
+    {
+      "id": "jnsm-5befd7d42004b763d3fe",
+      "year": 1987,
+      "event": "Перша палестинська інтіфада",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1209M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1209M/"
+      ]
+    },
+    {
+      "id": "uinp-56ea9bfe7ae070d5722a",
+      "year": "Рік не зазначено",
+      "event": "Перший Курултай кримськотатарського народу в Криму",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/9/pershyy-kurultay-krymsko-tatarskogo-narodu-u-krymu",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/9/pershyy-kurultay-krymsko-tatarskogo-narodu-u-krymu"
+      ]
+    }
+  ],
+  "12-10": [
+    {
+      "id": "jnsm-f17eb14a9c036210c96e",
+      "year": 1510,
+      "event": "Португальське завоюваня Гоа",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1210Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1210Q/"
+      ]
+    },
+    {
+      "id": "jnsm-1b5d80587c794f716ccd",
+      "year": 1898,
+      "event": "Завершення Іспано-американської війни",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1210N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1210N/"
+      ]
+    },
+    {
+      "id": "jnsm-1f4882b967eb43e37a26",
+      "year": 1901,
+      "event": "Перші Нобелівські премії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1210M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1210M/"
+      ]
+    },
+    {
+      "id": "jnsm-2f2e71cd1ace4c779482",
+      "year": 1948,
+      "event": "Загальна декларація прав людини",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1210T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1210T/"
+      ]
+    },
+    {
+      "id": "jnsm-b3228006b9d383c6e686",
+      "year": 2006,
+      "event": "Помер Августо Піночет",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1210P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1210P/"
+      ]
+    },
+    {
+      "id": "uinp-1ef336c25e3273de10f3",
+      "year": "Рік не зазначено",
+      "event": "Народився Олекса Бахматюк",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/10/narodyvsya-oleksa-bahmatyuk",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/10/narodyvsya-oleksa-bahmatyuk"
+      ]
+    }
+  ],
+  "12-11": [
+    {
+      "id": "jnsm-3b0825d312e3c7b6601c",
+      "year": 1718,
+      "event": "Загибель Карла XII",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1211Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1211Q/"
+      ]
+    },
+    {
+      "id": "uinp-3d748bcec353c54dcf07",
+      "year": 1872,
+      "event": "народився Андрій Яковлів, політичний діяч часів УНР",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/11/1872-narodyvsya-andriy-yakovliv-politychnyy-diyach-chasiv-unr",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/11/1872-narodyvsya-andriy-yakovliv-politychnyy-diyach-chasiv-unr"
+      ]
+    },
+    {
+      "id": "jnsm-f1eb8ee8fa0989805096",
+      "year": 1936,
+      "event": "Зречення Едварда VIII",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1211P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1211P/"
+      ]
+    },
+    {
+      "id": "jnsm-e2d6d6dab42d91ce79e9",
+      "year": 1972,
+      "event": "Остання висадка людини на Місяць",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1211N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1211N/"
+      ]
+    },
+    {
+      "id": "jnsm-79546f656856f7d41455",
+      "year": 1994,
+      "event": "Перша Чеченська війна",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1211M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1211M/"
+      ]
+    },
+    {
+      "id": "uinp-4c7589275b243fa91ee0",
+      "year": "Рік не зазначено",
+      "event": "Народився Андрій Бандера",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/11/narodyvsya-andriy-bandera",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/11/narodyvsya-andriy-bandera"
+      ]
+    }
+  ],
+  "12-12": [
+    {
+      "id": "jnsm-fae1ae10fc87a07bbbc9",
+      "year": 627,
+      "event": "Битва при Ніневії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1212Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1212Q/"
+      ]
+    },
+    {
+      "id": "uinp-ac4bade196c86d2fd424",
+      "year": 1890,
+      "event": "Андрій Мельник - полковник Армії УНР, голова Організації Українських Націоналістів",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/12/1890-12-grudnya-u-seli-volya-yakubova-na-lvivshchyni-narodyvsya-andriy-melnyk-organizator-formaciyi-sichovyh-strilciv-u-kyyevi-odyn-iz-organizatoriv-uvo-golova-provodu-oun-iz-1938-go",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/12/1890-12-grudnya-u-seli-volya-yakubova-na-lvivshchyni-narodyvsya-andriy-melnyk-organizator-formaciyi-sichovyh-strilciv-u-kyyevi-odyn-iz-organizatoriv-uvo-golova-provodu-oun-iz-1938-go"
+      ]
+    },
+    {
+      "id": "jnsm-39bedd69c9503e5dc41c",
+      "year": 1901,
+      "event": "Перший сеанс трансатлантичного радіозв'язку",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1212M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1212M/"
+      ]
+    },
+    {
+      "id": "jnsm-54e462b0d51614f7a254",
+      "year": 1925,
+      "event": "Реза-хан Пехлеві — новий шах Персії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1212P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1212P/"
+      ]
+    },
+    {
+      "id": "jnsm-d3e086212974381d9d51",
+      "year": 1963,
+      "event": "Незалежність Кенії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1212N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1212N/"
+      ]
+    }
+  ],
+  "12-13": [
+    {
+      "id": "jnsm-bae78367ba125b31e883",
+      "year": 1577,
+      "event": "Початок експедиції Френсіса Дрейка",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1213M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1213M/"
+      ]
+    },
+    {
+      "id": "jnsm-932630ef1d2afd8fbfb9",
+      "year": 1642,
+      "event": "Відкриття Нової Зеландії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1213N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1213N/"
+      ]
+    },
+    {
+      "id": "jnsm-d49d8eadcf1a46429af7",
+      "year": 1754,
+      "event": "Осман ІІІ — 25-й султан Османської імперії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1213U/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1213U/"
+      ]
+    },
+    {
+      "id": "uinp-22e2c0a8ba275b94c8bc",
+      "year": 1864,
+      "event": "Народився Віктор Зелінський, генерал Армії УНР",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/13/1864-narodyvsya-viktor-zelinskyy-general-armiyi-unr",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/13/1864-narodyvsya-viktor-zelinskyy-general-armiyi-unr"
+      ]
+    },
+    {
+      "id": "uinp-87c430249f0c4fea609a",
+      "year": 1877,
+      "event": "народився Микола Леонтович, композитор, автор «Щедрика»",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/13/1877-narodyvsya-mykola-leontovych",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/13/1877-narodyvsya-mykola-leontovych"
+      ]
+    },
+    {
+      "id": "uinp-91638e824e41797bb98a",
+      "year": 1893,
+      "event": "народився Микола Хвильовий",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/13/1893-narodyvsya-mykola-hvylovyy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/13/1893-narodyvsya-mykola-hvylovyy"
+      ]
+    },
+    {
+      "id": "uinp-2b4a8601d79908ea836e",
+      "year": 1926,
+      "event": "народився Ярослав Дашкевич, історик",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/13/1926-narodyvsya-yaroslav-dashkevych-istoryk",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/13/1926-narodyvsya-yaroslav-dashkevych-istoryk"
+      ]
+    },
+    {
+      "id": "uinp-48d96725b8ac70086777",
+      "year": 1928,
+      "event": "народився Євген Сверстюк",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/13/1928-narodyvsya-yevgen-sverstyuk",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/13/1928-narodyvsya-yevgen-sverstyuk"
+      ]
+    },
+    {
+      "id": "jnsm-75b3e5028a153dc86262",
+      "year": 1937,
+      "event": "Різанина в Нанкіні",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1213P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1213P/"
+      ]
+    },
+    {
+      "id": "jnsm-04a7e420a7582926320d",
+      "year": 1981,
+      "event": "Воєнний стан у Польщі",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1213T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1213T/"
+      ]
+    },
+    {
+      "id": "jnsm-9b269998c16ae2e25595",
+      "year": 2004,
+      "event": "«Золотий м'яч» Андрія Шевченка",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1213Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1213Q/"
+      ]
+    }
+  ],
+  "12-14": [
+    {
+      "id": "jnsm-3db9429b65cb92dd75da",
+      "year": 1575,
+      "event": "Король Польщі Стефан Баторій",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1214P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1214P/"
+      ]
+    },
+    {
+      "id": "uinp-ff3b546245a5fe553f92",
+      "year": 1840,
+      "event": "народився Михайло Старицький",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/14/1840-narodyvsya-myhaylo-staryckyy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/14/1840-narodyvsya-myhaylo-staryckyy"
+      ]
+    },
+    {
+      "id": "jnsm-811359339b16170523d3",
+      "year": 1911,
+      "event": "Підкорення Південного полюсу",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1214N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1214N/"
+      ]
+    },
+    {
+      "id": "jnsm-e3c51c367723a177ada0",
+      "year": 1918,
+      "event": "Зречення гетьмана Павла Скоропадського",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1214M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1214M/"
+      ]
+    },
+    {
+      "id": "uinp-ae95d02314707c631b57",
+      "year": 1918,
+      "event": "гетьман Павло Скоропадський підписав грамоту про зречення від влади.",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/14/1918-getman-pavlo-skoropadskyy-pidpysav-gramotu-pro-zrechennya-vid-vlady",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/14/1918-getman-pavlo-skoropadskyy-pidpysav-gramotu-pro-zrechennya-vid-vlady"
+      ]
+    },
+    {
+      "id": "jnsm-cfa9063c97be7609b5f1",
+      "year": 1932,
+      "event": "Боротьба з «петлюрівською українізацією»",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1214Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1214Q/"
+      ]
+    },
+    {
+      "id": "uinp-f5efa3b21a9c43c5b5f7",
+      "year": 1939,
+      "event": "СРСР виключили з Ліги націй",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/14/1939-srsr-vyklyuchyly-z-ligy-naciy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/14/1939-srsr-vyklyuchyly-z-ligy-naciy"
+      ]
+    },
+    {
+      "id": "jnsm-6de57174cbee2f122a14",
+      "year": 1947,
+      "event": "Грошова реформа і скасування карткової системи в СРСР",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1214T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1214T/"
+      ]
+    },
+    {
+      "id": "uinp-b029d0a98b1447a2234b",
+      "year": 1972,
+      "event": "народився Біліченко Геннадій, герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/14/1972-narodyvsya-bilichenko-gennadiy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/14/1972-narodyvsya-bilichenko-gennadiy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    }
+  ],
+  "12-15": [
+    {
+      "id": "jnsm-4df2732bd5d764027e86",
+      "year": 1640,
+      "event": "Жуан IV Відновитель — король Португалії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1215N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1215N/"
+      ]
+    },
+    {
+      "id": "jnsm-d9b68cf1092f8340eb73",
+      "year": 1791,
+      "event": "Білль про права",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1215M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1215M/"
+      ]
+    },
+    {
+      "id": "jnsm-34ea6fbb262fff06c71e",
+      "year": 1934,
+      "event": "Справа «Об'єднання українських націоналістів»",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1215T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1215T/"
+      ]
+    },
+    {
+      "id": "jnsm-970179b038e83749e9d8",
+      "year": 1970,
+      "event": "Перша посадка на Венеру",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1215P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1215P/"
+      ]
+    },
+    {
+      "id": "jnsm-f6fc8bff4f2d8bab20b9",
+      "year": 2000,
+      "event": "«Україна без Кучми»",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1215Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1215Q/"
+      ]
+    },
+    {
+      "id": "uinp-74a62a697a93de2ba952",
+      "year": "Рік не зазначено",
+      "event": "Центральна Рада прийняла закон про утворення Генерального суду",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/15/centralna-rada-pryynyala-zakon-pro-utvorennya-generalnogo-sudu",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/15/centralna-rada-pryynyala-zakon-pro-utvorennya-generalnogo-sudu"
+      ]
+    },
+    {
+      "id": "uinp-e63bd77d6fa009a90b32",
+      "year": "Рік не зазначено",
+      "event": "Народилася Ганна Собачко-Шостак",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/15/narodylasya-ganna-sobachko-shostak",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/15/narodylasya-ganna-sobachko-shostak"
+      ]
+    }
+  ],
+  "12-16": [
+    {
+      "id": "jnsm-8fd7468b6edc35023160",
+      "year": 1431,
+      "event": "Генріх Ланкастер — король Англії і Франції",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1216P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1216P/"
+      ]
+    },
+    {
+      "id": "jnsm-9a96e7104d9866c3d02b",
+      "year": 1740,
+      "event": "Війна за австрійську спадщину",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1216N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1216N/"
+      ]
+    },
+    {
+      "id": "uinp-67ce58ca46d411dfc851",
+      "year": 1896,
+      "event": "народилася Варвара Чередниченко",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/16/1896-narodylasya-varvara-cherednychenko",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/16/1896-narodylasya-varvara-cherednychenko"
+      ]
+    },
+    {
+      "id": "jnsm-ea6e29825dd1e7249b71",
+      "year": 1944,
+      "event": "Арденнська операція",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1216M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1216M/"
+      ]
+    },
+    {
+      "id": "jnsm-aaa12287179de32a831b",
+      "year": 2015,
+      "event": "Друга заборона Комуністичної партії України",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1216Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1216Q/"
+      ]
+    }
+  ],
+  "12-17": [
+    {
+      "id": "jnsm-9d4405b7b6ac8c1ac02b",
+      "year": 1475,
+      "event": "Османське завоювання князівства Феодоро",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1217T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1217T/"
+      ]
+    },
+    {
+      "id": "jnsm-4722f5498b95383b8428",
+      "year": 1668,
+      "event": "Дем'ян Многогрішний — гетьман Лівобережжя",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1217P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1217P/"
+      ]
+    },
+    {
+      "id": "jnsm-a3787e937dfeeafc9e23",
+      "year": 1819,
+      "event": "Сімон Болівар — президент Колумбії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1217N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1217N/"
+      ]
+    },
+    {
+      "id": "uinp-ef49f694364500e418f2",
+      "year": 1890,
+      "event": "народився Микола Кулєшов, біолог-селекціонер, академік Академії наук УРСР, репресований",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/17/parvapr",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/17/parvapr"
+      ]
+    },
+    {
+      "id": "jnsm-2fdd0456da151a8b57d9",
+      "year": 1903,
+      "event": "Перший у світі політ на літаку",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1217M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1217M/"
+      ]
+    },
+    {
+      "id": "uinp-9c532ee27a0697b4be58",
+      "year": 1908,
+      "event": "Народився Юрій Шевельов (Шерех)",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/17/1908-narodyvsya-yuriy-shevelov-shereh",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/17/1908-narodyvsya-yuriy-shevelov-shereh"
+      ]
+    },
+    {
+      "id": "jnsm-e2d13e646cf2043f5ebf",
+      "year": 1917,
+      "event": "Всеукраїнський з'їзд рад",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1217Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1217Q/"
+      ]
+    }
+  ],
+  "12-18": [
+    {
+      "id": "jnsm-38f5760da96ea9c6b7ed",
+      "year": 1271,
+      "event": "Китайська династія Юань",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1218N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1218N/"
+      ]
+    },
+    {
+      "id": "jnsm-4dd46e63c26a5f7f3ad9",
+      "year": 1865,
+      "event": "Скасування рабства у США",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1218M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1218M/"
+      ]
+    },
+    {
+      "id": "uinp-bf975e503a1c97f8f0a7",
+      "year": 1885,
+      "event": "народився Микола Погрібняк, художник",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/18/1885-narodyvsya-mykola-pogribnyak-hudozhnyk",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/18/1885-narodyvsya-mykola-pogribnyak-hudozhnyk"
+      ]
+    },
+    {
+      "id": "uinp-9059126c1c44810e7ac9",
+      "year": 1892,
+      "event": "народився Микола Куліш",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/18/1892-narodyvsya-mykola-kulish",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/18/1892-narodyvsya-mykola-kulish"
+      ]
+    },
+    {
+      "id": "jnsm-23f0a55fa29f13bf7e5e",
+      "year": 1917,
+      "event": "Українська академія мистецтв",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1218Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1218Q/"
+      ]
+    },
+    {
+      "id": "jnsm-f4a1e0af2facc2797325",
+      "year": 1917,
+      "event": "Перша російсько-українська війна",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1218P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1218P/"
+      ]
+    },
+    {
+      "id": "jnsm-5b62447a5f79945ccccf",
+      "year": 2007,
+      "event": "Другий уряд Юлії Тимошенко",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1218T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1218T/"
+      ]
+    },
+    {
+      "id": "jnsm-79c05a57fa4cb1bdacb9",
+      "year": 2011,
+      "event": "Помер Вацлав Гавел",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1218U/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1218U/"
+      ]
+    }
+  ],
+  "12-19": [
+    {
+      "id": "jnsm-1a990da39899e0ccd3a5",
+      "year": 1154,
+      "event": "Перший Плантагенет на престолі Англії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1219P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1219P/"
+      ]
+    },
+    {
+      "id": "jnsm-d4d960782b6705d738ac",
+      "year": 1916,
+      "event": "Закінчення Верденcької «м'ясорубки»",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1219Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1219Q/"
+      ]
+    },
+    {
+      "id": "jnsm-4049d202398bec1f4257",
+      "year": 1917,
+      "event": "Перший чемпіонат НХЛ",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1219N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1219N/"
+      ]
+    },
+    {
+      "id": "uinp-20ef3e4202180d136706",
+      "year": 1920,
+      "event": "народився Микола Руденко",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/19/1920-narodyvsya-mykola-rudenko",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/19/1920-narodyvsya-mykola-rudenko"
+      ]
+    },
+    {
+      "id": "jnsm-73d8e1cae997cb763ca6",
+      "year": 1946,
+      "event": "Перша Індокитайська війна",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1219U/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1219U/"
+      ]
+    },
+    {
+      "id": "uinp-389effe3703e18c6ce38",
+      "year": 1976,
+      "event": "народився Микола Лісовський",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/19/kenukgn",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/19/kenukgn"
+      ]
+    },
+    {
+      "id": "jnsm-3bcbe687c47456dae7a9",
+      "year": 1986,
+      "event": "Звільнення академіка Андрія Сахарова",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1219T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1219T/"
+      ]
+    },
+    {
+      "id": "jnsm-14bfa93d41dfe4119fd2",
+      "year": 1998,
+      "event": "Імпічмент президента Білла Клінтона",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1219M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1219M/"
+      ]
+    }
+  ],
+  "12-20": [
+    {
+      "id": "jnsm-091bdce120d539aa36d3",
+      "year": 1806,
+      "event": "Фрідріх Август — перший король Саксонії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1220Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1220Q/"
+      ]
+    },
+    {
+      "id": "uinp-57f5cc2b80f955ad1d2c",
+      "year": 1854,
+      "event": "народилася Євгенія Барвінська, піаністка",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/20/1854-narodylasya-yevgeniya-barvinska-pianistka",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/20/1854-narodylasya-yevgeniya-barvinska-pianistka"
+      ]
+    },
+    {
+      "id": "jnsm-8263e6c16e4546efdedf",
+      "year": 1917,
+      "event": "Всеросійська надзвичайна комісія",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1220M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1220M/"
+      ]
+    },
+    {
+      "id": "uinp-3ee2258c43086e2afbfc",
+      "year": 1974,
+      "event": "народився соліст Паризької національної опери, доброволець «ДУК-ПС» Василь Сліпак",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/20/1974-narodyvsya-solist-paryzkoyi-nacionalnoyi-opery-dobrovolec-duk-ps-vasyl-slipak",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/20/1974-narodyvsya-solist-paryzkoyi-nacionalnoyi-opery-dobrovolec-duk-ps-vasyl-slipak"
+      ]
+    },
+    {
+      "id": "jnsm-b893a87bc8d4c1522d07",
+      "year": 1989,
+      "event": "Американське вторгнення у Панаму",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1220P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1220P/"
+      ]
+    },
+    {
+      "id": "jnsm-701d1e63ab3c5ddd6c51",
+      "year": 1999,
+      "event": "Повернення Макао до складу Китаю",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1220N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1220N/"
+      ]
+    }
+  ],
+  "12-21": [
+    {
+      "id": "jnsm-800e866440978d1bec80",
+      "year": 69,
+      "event": "Рік чотирьох імператорів",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1221Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1221Q/"
+      ]
+    },
+    {
+      "id": "uinp-1ac66559d0c2c191a486",
+      "year": 1820,
+      "event": "народився Платон Симиренко, підприємець і меценат, один із піонерів української промисловості",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/21/1861-narodyvsya-yevgen-chykalenko",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/21/1861-narodyvsya-yevgen-chykalenko"
+      ]
+    },
+    {
+      "id": "uinp-e5b01bf5e559b3969721",
+      "year": 1861,
+      "event": "народився Євген Чикаленко, меценат, видавець",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/21/1861-narodyvsya-yevgen-chykalenko-mecenat-vydavec",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/21/1861-narodyvsya-yevgen-chykalenko-mecenat-vydavec"
+      ]
+    },
+    {
+      "id": "uinp-02dc8d2f7338fc47d4ea",
+      "year": 1870,
+      "event": "народився Михайло Остроградський, військовий діяч",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/21/1870-narodyvsya-myhaylo-ostrogradskyy-viyskovyy-diyach",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/21/1870-narodyvsya-myhaylo-ostrogradskyy-viyskovyy-diyach"
+      ]
+    },
+    {
+      "id": "jnsm-aabe0e267b72e4ce96f6",
+      "year": 1958,
+      "event": "Шарль де Голль — президент П'ятої республіки",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1221M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1221M/"
+      ]
+    },
+    {
+      "id": "uinp-f6186c2f5f7acbd45b12",
+      "year": 1971,
+      "event": "створення громадського Комітету захисту Ніни Строкатої-Караванської",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/21/1971-stvorennya-gromadskogo-komitetu-zahystu-niny-strokatoyi-karavanskoyi",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/21/1971-stvorennya-gromadskogo-komitetu-zahystu-niny-strokatoyi-karavanskoyi"
+      ]
+    },
+    {
+      "id": "jnsm-f3b460abcef9348ecf8e",
+      "year": 1975,
+      "event": "Напад на штаб-квартиру ОПЕК",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1221P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1221P/"
+      ]
+    },
+    {
+      "id": "jnsm-a2a4c875d37404a3acbb",
+      "year": 1988,
+      "event": "Теракт над Локербі",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1221N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1221N/"
+      ]
+    }
+  ],
+  "12-22": [
+    {
+      "id": "jnsm-407bfb98b6fdc0807b2d",
+      "year": 1135,
+      "event": "Стефан Блуаський — король Англії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1222N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1222N/"
+      ]
+    },
+    {
+      "id": "jnsm-7a0375558169d7d262e1",
+      "year": 1603,
+      "event": "Ахмед І — 14-й султан Османської імперії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1222T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1222T/"
+      ]
+    },
+    {
+      "id": "jnsm-5b449897312a0992434a",
+      "year": 1808,
+      "event": "Прем'єра «П'ятої симфонії» Бетховена",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1222Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1222Q/"
+      ]
+    },
+    {
+      "id": "jnsm-46fc739b551e4fbc3c3d",
+      "year": 1978,
+      "event": "Перше вбивство Андрія Чикатило",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1222P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1222P/"
+      ]
+    },
+    {
+      "id": "jnsm-247fb96ebc1be3ab070c",
+      "year": 1989,
+      "event": "Падіння диктатури Ніколає Чаушеску",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1222M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1222M/"
+      ]
+    },
+    {
+      "id": "uinp-8dc74f07412a93a296b7",
+      "year": "Рік не зазначено",
+      "event": "Українська Центральна Рада прийняла закон про утворення Головної скарбниці УНР",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/22/ukrayinska-centralna-rada-pryynyala-zakon-pro-utvorennya-golovnoyi-skarbnyci-unr",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/22/ukrayinska-centralna-rada-pryynyala-zakon-pro-utvorennya-golovnoyi-skarbnyci-unr"
+      ]
+    }
+  ],
+  "12-23": [
+    {
+      "id": "jnsm-9398635e232193113bd5",
+      "year": 1595,
+      "event": "Руська унійна церква",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1223M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1223M/"
+      ]
+    },
+    {
+      "id": "uinp-0ecdd3813cd0e17c8c36",
+      "year": 1878,
+      "event": "народився відомий вчений у галузі прикладної механіки Степан Тимошенко",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/23/1878-narodyvsya-vidomyy-vchenyy-u-galuzi-prykladnoyi-mehaniky-stepan-tymoshenko",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/23/1878-narodyvsya-vidomyy-vchenyy-u-galuzi-prykladnoyi-mehaniky-stepan-tymoshenko"
+      ]
+    },
+    {
+      "id": "jnsm-119cfaa691d1cdffcbd9",
+      "year": 1947,
+      "event": "Винайдення транзистора",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1223P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1223P/"
+      ]
+    },
+    {
+      "id": "jnsm-fb88914328527add207a",
+      "year": 1953,
+      "event": "Розстріл «банди Берії»",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1223N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1223N/"
+      ]
+    },
+    {
+      "id": "jnsm-79dda53f3fa7ea577540",
+      "year": 1986,
+      "event": "Перший безпосадковий і бездозаправний політ навколо Землі",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1223Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1223Q/"
+      ]
+    }
+  ],
+  "12-24": [
+    {
+      "id": "jnsm-b9cef433c4b3a7cd68a2",
+      "year": 1192,
+      "event": "Полонення Річарда Левове Серце",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1224Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1224Q/"
+      ]
+    },
+    {
+      "id": "jnsm-0af8d05bc3ec25579c20",
+      "year": 1814,
+      "event": "Закінчення Другої англо-американської війни",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1224M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1224M/"
+      ]
+    },
+    {
+      "id": "uinp-a2eb79cabb39c664b246",
+      "year": 1920,
+      "event": "народився Святослав Караванський, мовознавець, дисидент",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/24/1920-narodyvsya-svyatoslav-karavanskyy-movoznavec-dysydent",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/24/1920-narodyvsya-svyatoslav-karavanskyy-movoznavec-dysydent"
+      ]
+    },
+    {
+      "id": "jnsm-f8cf9740f6aaf6eacc7f",
+      "year": 1924,
+      "event": "Розпуск Української комуністичної партії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1224P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1224P/"
+      ]
+    },
+    {
+      "id": "jnsm-e7558fdf01cfc3ecb3d1",
+      "year": 1926,
+      "event": "Беніто Муссоліні — диктатор Італії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1224N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1224N/"
+      ]
+    },
+    {
+      "id": "uinp-081c90c65fa5c3740555",
+      "year": 1937,
+      "event": "народився В'ячеслав Чорновіл",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/24/1937-narodyvsya-vyacheslav-chornovil",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/24/1937-narodyvsya-vyacheslav-chornovil"
+      ]
+    }
+  ],
+  "12-25": [
+    {
+      "id": "jnsm-4795c880910cfe11a85b",
+      "year": 336,
+      "event": "Різдво Христове",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1225P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1225P/"
+      ]
+    },
+    {
+      "id": "jnsm-1722d063037800f166db",
+      "year": 800,
+      "event": "Карл Великий — імператор Заходу",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1225Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1225Q/"
+      ]
+    },
+    {
+      "id": "jnsm-f1d91b17136e38ebfd9b",
+      "year": 1000,
+      "event": "Іштван Святий — король Угорщини",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1225N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1225N/"
+      ]
+    },
+    {
+      "id": "jnsm-5af65bd8b84550cee04b",
+      "year": 1013,
+      "event": "Свен Вилобородий — перший датський король Англії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1225T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1225T/"
+      ]
+    },
+    {
+      "id": "uinp-306def0288b6ee11b730",
+      "year": 1848,
+      "event": "народився історик і етнограф Орест Левицький",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/25/1848-narodyvsya-istoryk-i-etnograf-orest-levyckyy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/25/1848-narodyvsya-istoryk-i-etnograf-orest-levyckyy"
+      ]
+    },
+    {
+      "id": "uinp-28571b732b9740095bf1",
+      "year": 1884,
+      "event": "народилася Анастасія Грінченко, письменниця, перекладачка, учасниця соціал-демократичного руху",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/25/1884-narodylasya-anastasiya-grinchenko-pysmennycya-perekladachka-uchasnycya-social-demokratychnogo-ruhu",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/25/1884-narodylasya-anastasiya-grinchenko-pysmennycya-perekladachka-uchasnycya-social-demokratychnogo-ruhu"
+      ]
+    },
+    {
+      "id": "jnsm-308b7a2db1aaa1495e5f",
+      "year": 1917,
+      "event": "Україна — республіка рад",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1225U/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1225U/"
+      ]
+    },
+    {
+      "id": "jnsm-1a598e0abf760624acb2",
+      "year": 1991,
+      "event": "Розпад Радянського Союзу",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1225M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1225M/"
+      ]
+    }
+  ],
+  "12-26": [
+    {
+      "id": "jnsm-1a34d16469ead75b3fcb",
+      "year": 1825,
+      "event": "Повстання декабристів у Санкт-Петербурзі",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1226T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1226T/"
+      ]
+    },
+    {
+      "id": "uinp-4bf5b801694f125347a9",
+      "year": 1898,
+      "event": "народився поет Євген Плужник",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/26/1001",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/26/1001"
+      ]
+    },
+    {
+      "id": "jnsm-254ab488815684349702",
+      "year": 1918,
+      "event": "Декларація Директорії Української Народної Республіки",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1226N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1226N/"
+      ]
+    },
+    {
+      "id": "uinp-b8ab1c94ef89074eb3fb",
+      "year": 1924,
+      "event": "народився краєзнавець Григорій Гуртовий",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/26/1924-narodyvsya-krayeznavec-grygoriy-gurtovyy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/26/1924-narodyvsya-krayeznavec-grygoriy-gurtovyy"
+      ]
+    },
+    {
+      "id": "jnsm-23bbc4624a899671c6d7",
+      "year": 1957,
+      "event": "Микола Підгорний — перший секретар ЦК КПУ",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1226P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1226P/"
+      ]
+    },
+    {
+      "id": "uinp-e62dc1dfa9ef6e46ec85",
+      "year": 1994,
+      "event": "народився Святослав Горбенко, Герой України",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/26/1994-narodyvsya-svyatoslav-gorbenko-geroy-ukrayiny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/26/1994-narodyvsya-svyatoslav-gorbenko-geroy-ukrayiny"
+      ]
+    },
+    {
+      "id": "jnsm-1cf28fee9f7a598897f6",
+      "year": 2004,
+      "event": "Землетрус в Індонезії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1226M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1226M/"
+      ]
+    },
+    {
+      "id": "jnsm-f42c4a447021454c4037",
+      "year": 2004,
+      "event": "«Третій» тур президентських виборів в Україні",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1226Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1226Q/"
+      ]
+    }
+  ],
+  "12-27": [
+    {
+      "id": "jnsm-9bb672093df85e09e14e",
+      "year": 1327,
+      "event": "Династія Бурбонів",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1227P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1227P/"
+      ]
+    },
+    {
+      "id": "jnsm-19c5f3fd84702516e670",
+      "year": 1831,
+      "event": "Кругосвітня подорож Чарльза Дарвіна",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1227N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1227N/"
+      ]
+    },
+    {
+      "id": "jnsm-5d16c1a11c16c46ed3d9",
+      "year": 1918,
+      "event": "Білгород — столиця радянської України",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1227Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1227Q/"
+      ]
+    },
+    {
+      "id": "jnsm-6948dec18f1beda5c07c",
+      "year": 1929,
+      "event": "Початок суцільної колективізації",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1227T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1227T/"
+      ]
+    },
+    {
+      "id": "uinp-ca541d8a68666a770df9",
+      "year": 1932,
+      "event": "прийнята постанова ЦВК і РНК СРСР №84 «Про встановлення єдиної паспортної системи по СРСР і обов’язкову прописку паспортів»",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/27/1932-pryynyata-postanova-cvk-i-rnk-srsr-no84-pro-vstanovlennya-yedynoyi-pasportnoyi-systemy-po-srsr-i-obovyazkovu-propysku-pasportiv",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/27/1932-pryynyata-postanova-cvk-i-rnk-srsr-no84-pro-vstanovlennya-yedynoyi-pasportnoyi-systemy-po-srsr-i-obovyazkovu-propysku-pasportiv"
+      ]
+    },
+    {
+      "id": "jnsm-9fe5e425f0417c668d1f",
+      "year": 1979,
+      "event": "Радянська окупація Афганістану",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1227M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1227M/"
+      ]
+    }
+  ],
+  "12-28": [
+    {
+      "id": "jnsm-d93b1e544aac618c7002",
+      "year": 1845,
+      "event": "Кирило-Мефодіївське товариство",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1228Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1228Q/"
+      ]
+    },
+    {
+      "id": "uinp-2e91478d42068d8a719e",
+      "year": 1886,
+      "event": "народився отаман Зелений",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/28/1886-narodyvsya-otaman-zelenyy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/28/1886-narodyvsya-otaman-zelenyy"
+      ]
+    },
+    {
+      "id": "jnsm-fceee0ab6a68454cfc25",
+      "year": 1895,
+      "event": "Народження кінематографу",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1228N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1228N/"
+      ]
+    },
+    {
+      "id": "jnsm-311a78bbcadf967fc146",
+      "year": 1908,
+      "event": "Найбільший землетрус у Європі",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1228M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1228M/"
+      ]
+    },
+    {
+      "id": "uinp-9ed2cd68ef963e9a7c9d",
+      "year": 1914,
+      "event": "народився Данило Шумук, політв'язень",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/28/1914-narodyvsya-danylo-shumuk-politvyazen",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/28/1914-narodyvsya-danylo-shumuk-politvyazen"
+      ]
+    },
+    {
+      "id": "uinp-6a4abb18935efc12a283",
+      "year": 1919,
+      "event": "похорон жертв білого терору у Києві",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/28/1919-pohoron-zhertv-bilogo-teroru-u-kyyevi",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/28/1919-pohoron-zhertv-bilogo-teroru-u-kyyevi"
+      ]
+    },
+    {
+      "id": "jnsm-cf0e5bf107ea9ab87cad",
+      "year": 1920,
+      "event": "Визнання радянською Росією незалежності УСРР",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1228P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1228P/"
+      ]
+    },
+    {
+      "id": "uinp-6e902fe98ca2c53280e9",
+      "year": 1977,
+      "event": "народився Максим Ридзанич, «Адам», учасник російсько-української війни, Герой України (посмертно).",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/28/1977-narodyvsya-maksym-rydzanych-adam-uchasnyk-rosiysko-ukrayinskoyi-viyny-geroy-ukrayiny-posmertno",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/28/1977-narodyvsya-maksym-rydzanych-adam-uchasnyk-rosiysko-ukrayinskoyi-viyny-geroy-ukrayiny-posmertno"
+      ]
+    }
+  ],
+  "12-29": [
+    {
+      "id": "uinp-142eee217c9db3e2c8ee",
+      "year": 1724,
+      "event": "помер Павло Полуботок",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/29/1724-pomer-pavlo-polubotok",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/29/1724-pomer-pavlo-polubotok"
+      ]
+    },
+    {
+      "id": "uinp-5f05574cac7179259173",
+      "year": 1891,
+      "event": "народився Володимир Симиренко, селекціонер",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/29/1891-narodyvsya-volodymyr-symyrenko-selekcioner",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/29/1891-narodyvsya-volodymyr-symyrenko-selekcioner"
+      ]
+    },
+    {
+      "id": "jnsm-a525c596540ee8e7d4d3",
+      "year": 1916,
+      "event": "Замах на Григорія Распутіна",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1229P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1229P/"
+      ]
+    },
+    {
+      "id": "jnsm-338650b6cfff4d38bdce",
+      "year": 1940,
+      "event": "Бомбардування Лондона",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1229M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1229M/"
+      ]
+    },
+    {
+      "id": "jnsm-1eb0defe22fe845c63dc",
+      "year": 1989,
+      "event": "Вацлав Гавел — президент Чехословаччини",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1229Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1229Q/"
+      ]
+    },
+    {
+      "id": "jnsm-601508e89210b3261aac",
+      "year": 2013,
+      "event": "Нещасний випадок з Міхаелем Шумахером",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1229N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1229N/"
+      ]
+    }
+  ],
+  "12-30": [
+    {
+      "id": "jnsm-f7fc298b173a912dd8a6",
+      "year": 1460,
+      "event": "Битва при Вейкфілді",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1230Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1230Q/"
+      ]
+    },
+    {
+      "id": "jnsm-c7a98ec40fff47bea809",
+      "year": 1922,
+      "event": "Попередня угода про створення СРСР",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1230M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1230M/"
+      ]
+    },
+    {
+      "id": "uinp-246b3507e4e9f5b3262d",
+      "year": 1975,
+      "event": "помер Іван Липовецький",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/30/1975-pomer-ivan-lypoveckyy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/30/1975-pomer-ivan-lypoveckyy"
+      ]
+    },
+    {
+      "id": "jnsm-e7fdf3c4d99499c9d692",
+      "year": 2006,
+      "event": "Страта Саддама Хусейна",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1230N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1230N/"
+      ]
+    },
+    {
+      "id": "jnsm-06f52f12ab2f3d468f7f",
+      "year": 2011,
+      "event": "Кім Чен Ин — новий керівник КНДР",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1230P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1230P/"
+      ]
+    }
+  ],
+  "12-31": [
+    {
+      "id": "jnsm-e2d5a6640f1d4c18ac16",
+      "year": 192,
+      "event": "Убивство імператора Коммода",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1231P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1231P/"
+      ]
+    },
+    {
+      "id": "jnsm-268a19e29857b94fb799",
+      "year": 406,
+      "event": "Вторгнення варварів у Галлію",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1231Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1231Q/"
+      ]
+    },
+    {
+      "id": "uinp-141ebbf82d50fac9b05d",
+      "year": 1596,
+      "event": "народився Петро Могила",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/31/1596-narodyvsya-petro-mogyla",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/31/1596-narodyvsya-petro-mogyla"
+      ]
+    },
+    {
+      "id": "uinp-70a1086ffc56bbd5a17b",
+      "year": 1877,
+      "event": "народився Гнат Хоткевич, письменник, бандурист",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/31/8003",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/31/8003"
+      ]
+    },
+    {
+      "id": "jnsm-0ede8efaeb817b0b6233",
+      "year": 1879,
+      "event": "Лампа розжарювання Едісона",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1231M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1231M/"
+      ]
+    },
+    {
+      "id": "uinp-9ec4980e5e30a965a4fb",
+      "year": 1892,
+      "event": "народився поет Михайль Семенко",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/gruden/31/1892-narodyvsya-poet-myhayl-semenko",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/gruden/31/1892-narodyvsya-poet-myhayl-semenko"
+      ]
+    },
+    {
+      "id": "jnsm-ed072fd236994acc60fe",
+      "year": 1999,
+      "event": "Відставка Бориса Єльцина",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/1231N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/1231N/"
+      ]
+    }
+  ]
+}

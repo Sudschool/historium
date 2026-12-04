@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Електронна бібліотека інтерактивів</title>
+    <!-- Підключення Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <!-- Головне меню на всю ширину з прилипанням до верхнього краю -->
+        <nav class="navbar navbar-expand-xl site-nav sticky-top" aria-label="Головна навігація">
+            <div class="grid-container w-100">
+                <div class="site-nav__bar">
+
+                    <a class="navbar-brand site-nav__brand m-0" href="#">
+                        <!-- SVG-логотип: грецький храм без кола, колір --bronze -->
+                        <svg class="site-nav__logo" viewBox="0 0 48 44" width="32" height="30" aria-hidden="true"
+                            focusable="false">
+                            <!-- Дах / фронтон (без кола) -->
+                            <polygon points="24,3 4,17 44,17" fill="var(--bronze)" />
+                            <!-- Три колони -->
+                            <rect x="9" y="20" width="5" height="13" rx="0.5" fill="var(--bronze)" />
+                            <rect x="21.5" y="20" width="5" height="13" rx="0.5" fill="var(--bronze)" />
+                            <rect x="34" y="20" width="5" height="13" rx="0.5" fill="var(--bronze)" />
+                            <!-- Дві сходинки основи -->
+                            <rect x="7" y="35" width="34" height="3.5" rx="1.75" fill="var(--bronze)" />
+                            <rect x="4" y="40" width="40" height="3.5" rx="1.75" fill="var(--bronze)" />
+                        </svg>
+
+                        <span class="site-nav__title">ІСТОРІУМ</span>
+                        <span class="site-nav__subtitle d-none d-sm-inline">Електронна бібліотека інтерактивів</span>
+                    </a>
+
+                    <div class="site-nav__actions">
+                        <a class="nav-link site-nav__fav" href="#favorites" aria-label="Обране, елементів: 3">
+                            <span aria-hidden="true">☆</span>
+                            <span>Обране</span>
+                            <span id="favCounter" class="site-nav__badge">3</span>
+                        </a>
+
+                        <button class="navbar-toggler site-nav__toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false"
+                            aria-label="Перемкнути навігацію">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+
+                    <div class="collapse navbar-collapse site-nav__collapse" id="mainNav">
+                        <ul class="navbar-nav ms-xl-auto mt-2 mt-xl-0 gap-xl-2 align-items-xl-center">
+                            <li class="nav-item">
+                                <a class="nav-link site-nav__link active" aria-current="page" href="#">Головна</a>
+                            </li>
+
+                            <!-- Випадаюче меню вибору класів -->
+                            <li class="nav-item dropdown">
+                                <a class="nav-link site-nav__link dropdown-toggle" href="#classes" id="classesDropdown"
+                                    role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    5–9 класи
+                                </a>
+                                <ul class="dropdown-menu site-nav__dropdown" aria-labelledby="classesDropdown">
+                                    <li><a class="dropdown-item site-nav__dropdown-item" href="#class-5">5 клас</a></li>
+                                    <li><a class="dropdown-item site-nav__dropdown-item" href="#class-6">6 клас</a></li>
+                                    <li><a class="dropdown-item site-nav__dropdown-item" href="#class-7">7 клас</a></li>
+                                    <li><a class="dropdown-item site-nav__dropdown-item" href="#class-8">8 клас</a></li>
+                                    <li><a class="dropdown-item site-nav__dropdown-item" href="#class-9">9 клас</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item site-nav__dropdown-item" href="#classes-all">Усі
+                                            класи</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link site-nav__link" href="#exercises">Інтерактиви</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link site-nav__link" href="#about">Про проєкт</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </nav>
+
+        <header class="header">
+            <div class="grid-container w-100">
+                <div>
+                    <!-- Перший поверх - картинка -->
+                    <div class="header__top">
+                        <img class="w-100" src="assets/img/sehir-xanc_cover.png" alt="Досліджуй історію" />
+                    </div>
+                    <div class="about w-100">
+                        <h6>ЕЛЕКТРОННА БІБЛІОТЕКА</h6>
+                        <h1>Досліджуй історію</h1>
+                        <span>Інтерактивні вправи для 5-9 класів</span>
+                    </div>
+                    <form class="search-box" role="search" aria-label="Пошук по бібліотеці">
+                        <label class="visually-hidden" for="librarySearch">Пошук</label>
+                        <input id="librarySearch" class="search-box__input" type="search" name="q"
+                            placeholder="Знайти тему, параграф або вправу..." autocomplete="off" />
+                        <button class="search-box__btn" type="submit" aria-label="Виконати пошук">
+                            <svg class="search-box__icon" viewBox="0 0 24 24" width="22" height="22" fill="none"
+                                stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <circle cx="11" cy="11" r="7" />
+                                <line x1="16.65" y1="16.65" x2="21" y2="21" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </header>
+
+        <!-- Середній блок за схемою: main зліва + asset справа -->
+        <div class="middle-section grid-container w-100">
+            <div class="middle-grid">
+                <main class="main" aria-label="Основний контент">
+                    <h2 class="fw-bold mb-4">Оберіть клас</h2>
+                    <!-- Основний контент сторінки -->
+                    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                        <!-- 5 клас -->
+                        <div class="col">
+                            <a href="./grade-5.html" class="card h-100 text-decoration-none text-dark history-card">
+                                <div class="ratio ratio-16x9 overflow-hidden">
+                                    <img src="assets/img/5.jpg" class="w-100 h-100 object-fit-cover"
+                                        alt="5 клас — Вступ до історії">
+                                </div>
+                                <div class="card-body">
+                                    <h2 class="h5 card-title fw-bold mb-1">5 клас</h2>
+                                    <p class="card-text text-secondary mb-0">Вступ до історії</p>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- 6 клас -->
+                        <div class="col">
+                            <a href="./grade-6.html" class="card h-100 text-decoration-none text-dark history-card">
+                                <div class="ratio ratio-16x9 overflow-hidden">
+                                    <img src="assets/img/6.jpg" class="w-100 h-100 object-fit-cover"
+                                        alt="6 клас — Стародавній світ">
+                                </div>
+                                <div class="card-body">
+                                    <h2 class="h5 card-title fw-bold mb-1">6 клас</h2>
+                                    <p class="card-text text-secondary mb-0">Стародавній світ</p>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- 7 клас -->
+                        <div class="col">
+                            <a href="./grade-7.html" class="card h-100 text-decoration-none text-dark history-card">
+                                <div class="ratio ratio-16x9 overflow-hidden">
+                                    <img src="assets/img/7.jpg" class="w-100 h-100 object-fit-cover img-pos-7"
+                                        alt="7 клас — Середньовіччя">
+                                </div>
+                                <div class="card-body">
+                                    <h2 class="h5 card-title fw-bold mb-1">7 клас</h2>
+                                    <p class="card-text text-secondary mb-0">Середньовіччя</p>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- 8 клас -->
+                        <div class="col">
+                            <a href="./grade-8.html" class="card h-100 text-decoration-none text-dark history-card">
+                                <div class="ratio ratio-16x9 overflow-hidden">
+                                    <img src="assets/img/8.jpg" class="w-100 h-100 object-fit-cover" alt="8 клас">
+                                </div>
+                                <div class="card-body">
+                                    <h2 class="h5 card-title fw-bold mb-1">8 клас</h2>
+                                    <p class="card-text text-secondary mb-0">Ранній новий час</p>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- 9 клас -->
+                        <div class="col">
+                            <a href="./grade-9.html" class="card h-100 text-decoration-none text-dark history-card">
+                                <div class="ratio ratio-16x9 overflow-hidden">
+                                    <img src="assets/img/9.jpg" class="w-100 h-100 object-fit-cover img-pos-9"
+                                        alt="9 клас">
+                                </div>
+                                <div class="card-body">
+                                    <h2 class="h5 card-title fw-bold mb-1">9 клас</h2>
+                                    <p class="card-text text-secondary mb-0">Новий час (ХІХ ст.)</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </main>
+
+                <aside class="asset" aria-label="Додатковий блок">
+                    <!-- Правий блок asset -->
+                    <h2 class="fw-bold mb-4">Цей день в історії</h2>
+                    <div class="card history-calendar">
+                        <div class="card-body p-3 p-sm-4">
+                            <!-- Шапка календаря з перемиканням місяців -->
+                            <div class="d-flex align-items-center gap-2 mb-3">
+                                <button type="button" class="history-calendar__nav" id="calPrev"
+                                    aria-label="Попередній місяць">
+                                    &#8249;
+                                </button>
+                                <h2 class="history-calendar__title mb-0" id="calMonthTitle">Календар</h2>
+                                <button type="button" class="history-calendar__nav" id="calNext"
+                                    aria-label="Наступний місяць">
+                                    &#8250;
+                                </button>
+                            </div>
+
+                            <!-- Дні тижня -->
+                            <div class="history-calendar__weekdays" aria-hidden="true">
+                                <span>Пн</span>
+                                <span>Вт</span>
+                                <span>Ср</span>
+                                <span>Чт</span>
+                                <span>Пт</span>
+                                <span>Сб</span>
+                                <span>Нд</span>
+                            </div>
+
+                            <!-- Сітка чисел -->
+                            <div class="history-calendar__days" id="calDaysGrid" role="grid" aria-label="Дні місяця">
+                                <!-- Заповнюється автоматично через JS або статично -->
+                            </div>
+
+                            <hr class="history-calendar__divider my-3">
+
+                            <!-- Блок події обраного дня -->
+                            <div class="history-calendar__event">
+                                <h3 class="history-calendar__event-title mb-1" id="calEventHeading">Події дня
+                                </h3>
+                                <div class="history-calendar__event-text mb-2" id="calEventText" aria-live="polite">
+                                    Завантаження…
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+
+        <footer class="footer grid-container w-100 py-4">
+            <div class="footer__box">
+                <div class="footer__columns">
+                    <section>
+                        <h2>ІСТОРІУМ</h2>
+                        <p>Електронна бібліотека інтерактивів з історії для 5–9 класів.</p>
+                    </section>
+                    <nav aria-label="Навігація у підвалі">
+                        <h2>Навігація</h2>
+                        <ul>
+                            <li><a href="./grade-5.html">5 клас</a></li>
+                            <li><a href="./grade-6.html">6 клас</a></li>
+                            <li><a href="./grade-7.html">7 клас</a></li>
+                            <li><a href="./grade-8.html">8 клас</a></li>
+                            <li><a href="./grade-9.html">9 клас</a></li>
+                        </ul>
+                    </nav>
+                    <section id="about">
+                        <h2>Про проєкт</h2>
+                        <p>Навчальні матеріали та історичний календар.</p>
+                        <p class="footer__source-title">Джерела календаря:</p>
+                        <ul>
+                            <li><a href="https://uinp.gov.ua/istorychnyy-kalendar">УІНП</a></li>
+                            <li><a href="https://www.jnsm.com.ua/">Цей день в історії (JNSM)</a></li>
+                        </ul>
+                    </section>
+                </div>
+                <div class="footer__bottom">ІСТОРІУМ · Освітній проєкт</div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Підключення Bootstrap JS (включає Popper для випадаючих меню, підказок тощо) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+    <script>
+        function setFavoritesCount(count) {
+            const badge = document.getElementById('favCounter');
+            const link = badge?.closest('.site-nav__fav');
+            if (!badge) return;
+
+            badge.textContent = String(count);
+            badge.classList.toggle('d-none', count <= 0);
+            if (link) {
+                link.setAttribute('aria-label', `Обране, елементів: ${count}`);
+            }
+        }
+    </script>
+    <!-- Календар -->
+    <script src="./js/calendar.js" defer></script>
+
+</body>
+
+</html>

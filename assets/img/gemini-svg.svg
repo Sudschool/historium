@@ -1,0 +1,120 @@
+<svg width="1040" height="1420" viewBox="0 0 1040 1420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect width="1040" height="1420" fill="#F8F9FA" />
+
+  
+  <text x="40" y="36" fill="#1E293B" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">Макет 1. Головна сторінка</text>
+
+  
+  <g id="Page_Container">
+    <rect x="40" y="56" width="960" height="1324" rx="24" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
+
+    
+    <g id="Header">
+      
+      <g id="Logo" transform="translate(64, 78)">
+        <path d="M14 2L2 8V10H26V8L14 2ZM5 12V20H8V12H5ZM12.5 12V20H15.5V12H12.5ZM20 12V20H23V12H20ZM2 22V25H26V22H2Z" fill="#B4975A" />
+        <text x="36" y="20" fill="#1E293B" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="0.5">ІСТОРІУМ</text>
+      </g>
+
+      
+      <g id="Header_Actions" transform="translate(920, 82)">
+        
+        <circle cx="8" cy="8" r="6" stroke="#475569" stroke-width="1.8" />
+        <line x1="12.5" y1="12.5" x2="17" y2="17" stroke="#475569" stroke-width="1.8" stroke-linecap="round" />
+        
+        <line x1="32" y1="4" x2="50" y2="4" stroke="#475569" stroke-width="1.8" stroke-linecap="round" />
+        <line x1="32" y1="10" x2="50" y2="10" stroke="#475569" stroke-width="1.8" stroke-linecap="round" />
+        <line x1="32" y1="16" x2="50" y2="16" stroke="#475569" stroke-width="1.8" stroke-linecap="round" />
+      </g>
+    </g>
+
+    
+    <g id="Hero_Section">
+      
+      <rect x="64" y="124" width="912" height="440" rx="16" fill="#CBD5E1" />
+      <line x1="64" y1="124" x2="976" y2="564" stroke="#94A3B8" stroke-width="1" stroke-dasharray="6 6" />
+      <line x1="976" y1="124" x2="64" y2="564" stroke="#94A3B8" stroke-width="1" stroke-dasharray="6 6" />
+      <text x="520" y="348" text-anchor="middle" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600">Hero Image Placeholder (912 × 440)</text>
+
+      
+      <rect x="80" y="524" width="150" height="26" rx="13" fill="#1E293B" fill-opacity="0.75" />
+      <text x="155" y="541" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500">istorium.example.com</text>
+
+      
+      <rect x="64" y="576" width="912" height="106" rx="12" fill="#23303E" />
+      <text x="88" y="604" fill="#D4B475" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">ЕЛЕКТРОННА БІБЛІОТЕКА</text>
+      <text x="88" y="636" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Досліджуй історію</text>
+      <text x="88" y="662" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400">Інтерактивні вправи для 5–9 класів</text>
+    </g>
+
+    
+    <g id="Search_Bar">
+      <rect x="64" y="700" width="912" height="46" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+      <circle cx="88" cy="722" r="6" stroke="#94A3B8" stroke-width="1.6" />
+      <line x1="92.5" y1="726.5" x2="97" y2="731" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" />
+      <text x="108" y="728" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="14">Знайти тему, параграф або вправу...</text>
+    </g>
+
+    
+    <g id="Classes_Section">
+      <text x="64" y="782" fill="#1E293B" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">Обери свій клас</text>
+
+      
+      
+
+      
+      <g id="Card_5_Grade" transform="translate(64, 800)">
+        <rect width="288" height="238" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <path d="M0 12C0 5.37258 5.37258 0 12 0H276C282.627 0 288 5.37258 288 12V162H0V12Z" fill="#E2E8F0" />
+        <text x="144" y="86" text-anchor="middle" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600">5.jpg (16:9 — 288×162)</text>
+        <text x="16" y="192" fill="#1E293B" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">5 клас</text>
+        <text x="16" y="216" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="13">Вступ до історії</text>
+      </g>
+
+      
+      <g id="Card_6_Grade" transform="translate(376, 800)">
+        <rect width="288" height="238" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <path d="M0 12C0 5.37258 5.37258 0 12 0H276C282.627 0 288 5.37258 288 12V162H0V12Z" fill="#E2E8F0" />
+        <text x="144" y="86" text-anchor="middle" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600">6.jpg (16:9 — 288×162)</text>
+        <text x="16" y="192" fill="#1E293B" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">6 клас</text>
+        <text x="16" y="216" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="13">Стародавній світ</text>
+      </g>
+
+      
+      <g id="Card_7_Grade" transform="translate(688, 800)">
+        <rect width="288" height="238" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <path d="M0 12C0 5.37258 5.37258 0 12 0H276C282.627 0 288 5.37258 288 12V162H0V12Z" fill="#E2E8F0" />
+        <text x="144" y="86" text-anchor="middle" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600">7.jpg (16:9 — 288×162)</text>
+        <text x="16" y="192" fill="#1E293B" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">7 клас</text>
+        <text x="16" y="216" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="13">Середньовіччя</text>
+      </g>
+
+      
+
+      
+      <g id="Card_8_Grade" transform="translate(64, 1062)">
+        <rect width="288" height="238" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <path d="M0 12C0 5.37258 5.37258 0 12 0H276C282.627 0 288 5.37258 288 12V162H0V12Z" fill="#E2E8F0" />
+        <text x="144" y="86" text-anchor="middle" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600">8.jpg (16:9 — 288×162)</text>
+        <text x="16" y="192" fill="#1E293B" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">8 клас</text>
+        <text x="16" y="216" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="13">Ранній Новий час</text>
+      </g>
+
+      
+      <g id="Card_9_Grade" transform="translate(376, 1062)">
+        <rect width="288" height="238" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <path d="M0 12C0 5.37258 5.37258 0 12 0H276C282.627 0 288 5.37258 288 12V162H0V12Z" fill="#E2E8F0" />
+        <text x="144" y="86" text-anchor="middle" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600">9.jpg (16:9 — 288×162)</text>
+        <text x="16" y="192" fill="#1E293B" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">9 клас</text>
+        <text x="16" y="216" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="13">Новий час</text>
+      </g>
+    </g>
+
+    
+    <g id="Footer">
+      <line x1="64" y1="1332" x2="976" y2="1332" stroke="#E2E8F0" stroke-width="1.2" />
+      <text x="520" y="1360" text-anchor="middle" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="13">Каталог · Про бібліотеку · Матеріали для вчителя</text>
+    </g>
+  </g>
+</svg>

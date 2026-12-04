@@ -1,0 +1,2511 @@
+{
+  "02-01": [
+    {
+      "id": "jnsm-92252319830c12ae25b6",
+      "year": 1327,
+      "event": "Коронація Едварда ІІІ Плантагенета",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0201T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0201T/"
+      ]
+    },
+    {
+      "id": "jnsm-c67788cac71a20e6f284",
+      "year": 1328,
+      "event": "«Прокляті королі»",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0201N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0201N/"
+      ]
+    },
+    {
+      "id": "jnsm-442a8a1a3d22daf71e13",
+      "year": 1733,
+      "event": "Смерть Августа Сильного",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0201P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0201P/"
+      ]
+    },
+    {
+      "id": "uinp-d1dff03733618fdc7a7b",
+      "year": 1897,
+      "event": "народився Євген Маланюк",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/1/1897-narodyvsya-yevgen-malanyuk",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/1/1897-narodyvsya-yevgen-malanyuk"
+      ]
+    },
+    {
+      "id": "jnsm-91af4a2fcb88fb204b0d",
+      "year": 1946,
+      "event": "Трюгве Лі — перший Генеральний секретар ООН",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0201Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0201Q/"
+      ]
+    },
+    {
+      "id": "uinp-c948916b8ea29d663759",
+      "year": 1976,
+      "event": "народився Олександр Бабич, учасник російсько-української війни, нагороджений орденом Богдана Хмельницького ІІІ ступеня (посмертно).",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/1/1976-narodyvsya-oleksandr-babych-uchasnyk-rosiysko-ukrayinskoyi-viyny-nagorodzhenyy-ordenom-bogdana-hmelnyckogo-iii-stupenya-posmertno",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/1/1976-narodyvsya-oleksandr-babych-uchasnyk-rosiysko-ukrayinskoyi-viyny-nagorodzhenyy-ordenom-bogdana-hmelnyckogo-iii-stupenya-posmertno"
+      ]
+    },
+    {
+      "id": "jnsm-9ebed18b94b8e423dd23",
+      "year": 1979,
+      "event": "Аятола Хомейні — новий лідер Ірану",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0201M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0201M/"
+      ]
+    }
+  ],
+  "02-02": [
+    {
+      "id": "jnsm-81d8e28b494ffff2ee75",
+      "year": 962,
+      "event": "Римська імперія Оттона Великого",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0202N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0202N/"
+      ]
+    },
+    {
+      "id": "jnsm-4e3e1b954ef416e2588b",
+      "year": 1461,
+      "event": "Битва біля Мортімерс-Крос",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0202Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0202Q/"
+      ]
+    },
+    {
+      "id": "jnsm-e4033bb1cd26f5b84b72",
+      "year": 1653,
+      "event": "Місто Новий Амстердам",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0202P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0202P/"
+      ]
+    },
+    {
+      "id": "uinp-ee7babb6982f3fa456fc",
+      "year": 1812,
+      "event": "народився Євген Гребінка, письменник, видавець",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/2/1812-narodyvsya-yevgen-grebinka-pysmennyk-vydavec",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/2/1812-narodyvsya-yevgen-grebinka-pysmennyk-vydavec"
+      ]
+    },
+    {
+      "id": "uinp-64c44e30d5a4aa62b04a",
+      "year": 1901,
+      "event": "народився Валер'ян Підмогильний, письменник",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/2/1901-narodyvsya-valeryan-pidmogylnyy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/2/1901-narodyvsya-valeryan-pidmogylnyy"
+      ]
+    },
+    {
+      "id": "uinp-d6b25e95d5924fdc925a",
+      "year": 1918,
+      "event": "народився Ізраїль Гольштейн, кінорежисер, оператор, сценарист",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/2/1918-narodyvsyakinorezhyser-operator-i-scenaryst-izrayil-golshteyn",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/2/1918-narodyvsyakinorezhyser-operator-i-scenaryst-izrayil-golshteyn"
+      ]
+    },
+    {
+      "id": "uinp-d72a574fc4271558a997",
+      "year": 1926,
+      "event": "народилася Оксана Попович, член УГГ, політв`язень",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/2/1926-narodylasya-oksana-popovych-chlen-ugg-politvyazen",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/2/1926-narodylasya-oksana-popovych-chlen-ugg-politvyazen"
+      ]
+    },
+    {
+      "id": "jnsm-5d55aa220480dbf0d10c",
+      "year": 1943,
+      "event": "Закінчення Сталінградської битви",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0202M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0202M/"
+      ]
+    },
+    {
+      "id": "uinp-0263628dce3a808ecbb0",
+      "year": 1975,
+      "event": "народився Андрій Галущенко «Ендрю», волонтер, Народний Герой України (посмертно).",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/2/1975-narodyvsya-andriy-galushchenko-endryu-volonter-narodnyy-geroy-ukrayiny-posmertno",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/2/1975-narodyvsya-andriy-galushchenko-endryu-volonter-narodnyy-geroy-ukrayiny-posmertno"
+      ]
+    },
+    {
+      "id": "uinp-22258ff7e99a8d519b5e",
+      "year": 1995,
+      "event": "народився Микита Яровой, учасник російсько-української війни, Герой України (посмертно).",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/2/1995-narodyvsya-mykyta-yarovoy-uchasnyk-rosiysko-ukrayinskoyi-viyny-geroy-ukrayiny-posmertno",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/2/1995-narodyvsya-mykyta-yarovoy-uchasnyk-rosiysko-ukrayinskoyi-viyny-geroy-ukrayiny-posmertno"
+      ]
+    }
+  ],
+  "02-03": [
+    {
+      "id": "jnsm-262e7f9de3e4ef3b4dcf",
+      "year": 1509,
+      "event": "Битва біля Діу",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0203Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0203Q/"
+      ]
+    },
+    {
+      "id": "uinp-71e74cedb7cf1a3ddc36",
+      "year": 1861,
+      "event": "народився Віталій Гудима, генерал-хорунжий Армії УНР",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/3/1861-narodyvsya-vitaliy-gudyma-general-horunzhyy-armiyi-unr",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/3/1861-narodyvsya-vitaliy-gudyma-general-horunzhyy-armiyi-unr"
+      ]
+    },
+    {
+      "id": "uinp-7268eec14cbdff7f8e05",
+      "year": 1864,
+      "event": "народився Володимир Самійленко",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/3/1864-narodyvsya-volodymyr-samiylenko",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/3/1864-narodyvsya-volodymyr-samiylenko"
+      ]
+    },
+    {
+      "id": "uinp-77c7dcf759356dc3330d",
+      "year": 1918,
+      "event": "українські частини очистили Поділ від червоногвардійців.",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/3/1918-v-hodi-bilshovyckogo-zakolotu-na-kyyivskomu-zavodi-arsenal-ukrayinski-chastyny-ochystyly-podil-vid-chervonogvardiyciv",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/3/1918-v-hodi-bilshovyckogo-zakolotu-na-kyyivskomu-zavodi-arsenal-ukrayinski-chastyny-ochystyly-podil-vid-chervonogvardiyciv"
+      ]
+    },
+    {
+      "id": "uinp-a92deff87cd62929d5ec",
+      "year": 1918,
+      "event": "народилася поетеса Любов Забашта",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/3/1918-narodylasya-poetesa-lyubov-zabashta",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/3/1918-narodylasya-poetesa-lyubov-zabashta"
+      ]
+    },
+    {
+      "id": "jnsm-7032899aa9a7ca930242",
+      "year": 1929,
+      "event": "Створення Організації українських націоналістів",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0203N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0203N/"
+      ]
+    },
+    {
+      "id": "jnsm-b1a5eed382d04fb35364",
+      "year": 1950,
+      "event": "Арешт Клауса Фукса",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0203P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0203P/"
+      ]
+    },
+    {
+      "id": "jnsm-4f26a2e71be9c33c5da2",
+      "year": 1953,
+      "event": "«Світ мовчання» Жака-Іва Кусто",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0203M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0203M/"
+      ]
+    }
+  ],
+  "02-04": [
+    {
+      "id": "uinp-93e6e888c8f016daf91b",
+      "year": 1494,
+      "event": "помер Юрій Дрогобич (Котермак), просвітник і гуманіст епохи Відродження",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/4/1494-pomer-yuriy-drogobych-kotermak-prosvitnyk-i-gumanist-epohy-vidrodzhennya",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/4/1494-pomer-yuriy-drogobych-kotermak-prosvitnyk-i-gumanist-epohy-vidrodzhennya"
+      ]
+    },
+    {
+      "id": "jnsm-acd5012e3af297b6d3ae",
+      "year": 1648,
+      "event": "Гетьман Богдан Хмельницький",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0204T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0204T/"
+      ]
+    },
+    {
+      "id": "uinp-be86847a4205c4c8dd4b",
+      "year": 1873,
+      "event": "народився Тимофій Сафонов, художник",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/4/1873-narodyvsya-tymofiy-safonov-hudozhnyk",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/4/1873-narodyvsya-tymofiy-safonov-hudozhnyk"
+      ]
+    },
+    {
+      "id": "uinp-ebdacf866f024b696c4a",
+      "year": 1877,
+      "event": "народився Микола Макаренко, мистецтвознавець",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/4/1877-narodyvsya-mykola-makarenko-mystectvoznavec",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/4/1877-narodyvsya-mykola-makarenko-mystectvoznavec"
+      ]
+    },
+    {
+      "id": "uinp-ecf9592d5053ac5d9744",
+      "year": 1880,
+      "event": "народився Климент Квітка, етнограф",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/4/1880-narodyvsya-klyment-kvitka",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/4/1880-narodyvsya-klyment-kvitka"
+      ]
+    },
+    {
+      "id": "uinp-6458d323b4ec495d4573",
+      "year": 1885,
+      "event": "народився Стeпан Максим Балей, психолог",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/4/1885-narodyvsya-stepan-maksym-baley-psyholog",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/4/1885-narodyvsya-stepan-maksym-baley-psyholog"
+      ]
+    },
+    {
+      "id": "uinp-85822253bfdb77ec22a9",
+      "year": 1924,
+      "event": "народилася Дарія Гусяк, зв'язкова УПА",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/4/1924-narodylasya-dariya-gusyak-zvyazkova-upa",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/4/1924-narodylasya-dariya-gusyak-zvyazkova-upa"
+      ]
+    },
+    {
+      "id": "uinp-916aeab46097ddbba44f",
+      "year": 1936,
+      "event": "народився Борис Мозолевський, археолог",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/4/1936-narodyvsya-borys-mozolevskyy-arheolog",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/4/1936-narodyvsya-borys-mozolevskyy-arheolog"
+      ]
+    },
+    {
+      "id": "jnsm-5215051a77079d39d6f1",
+      "year": 1945,
+      "event": "Кримська конференція",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0204M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0204M/"
+      ]
+    },
+    {
+      "id": "uinp-dc5d124374bf54b4ef16",
+      "year": 1981,
+      "event": "народився Сергій Колодій («Рубіж»), учасник російсько-української війни, Герой України (посмертно)",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/4/1981-narodyvsya-sergiy-kolodiy-zagyblyy-geroy-rosiysko-ukrayinskoyi-viny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/4/1981-narodyvsya-sergiy-kolodiy-zagyblyy-geroy-rosiysko-ukrayinskoyi-viny"
+      ]
+    },
+    {
+      "id": "uinp-05d2a4d649d0e1331dab",
+      "year": 1989,
+      "event": "народився Олег Науменко, учасник російсько-української війни, нагороджений орденом «За мужність» ІІІ ступеня (посмертно).",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/4/1989-narodyvsya-oleg-naumenko-uchasnyk-rosiysko-ukrayinskoyi-viyny-nagorodzhenyy-ordenom-za-muzhnist-iii-stupenya-posmertno",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/4/1989-narodyvsya-oleg-naumenko-uchasnyk-rosiysko-ukrayinskoyi-viyny-nagorodzhenyy-ordenom-za-muzhnist-iii-stupenya-posmertno"
+      ]
+    },
+    {
+      "id": "jnsm-7ca8560e3cf579cf505f",
+      "year": 2003,
+      "event": "Розпад Югославії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0204N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0204N/"
+      ]
+    },
+    {
+      "id": "jnsm-7486484b258f458eb1e6",
+      "year": 2004,
+      "event": "Соціальна мережа Facebook",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0204P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0204P/"
+      ]
+    },
+    {
+      "id": "jnsm-bab1397e958bca51cfdf",
+      "year": 2005,
+      "event": "Перший уряд Юлії Тимошенко",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0204Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0204Q/"
+      ]
+    }
+  ],
+  "02-05": [
+    {
+      "id": "jnsm-bc69fab321ed1981a5fc",
+      "year": 506,
+      "event": "«Римський закон вестготів» короля Аларіха",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0205P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0205P/"
+      ]
+    },
+    {
+      "id": "jnsm-d5eaa9e7445142e8a5ea",
+      "year": 1204,
+      "event": "Сходження на престол Олексія V Дуки",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0205Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0205Q/"
+      ]
+    },
+    {
+      "id": "jnsm-dd4956fe8b4d1bb4b0a9",
+      "year": 1721,
+      "event": "Церковна реформа Петра I",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0205T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0205T/"
+      ]
+    },
+    {
+      "id": "jnsm-a74ac10e49b0809f9bf3",
+      "year": 1818,
+      "event": "Французький маршал — король Швеції і Норвегії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0205M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0205M/"
+      ]
+    },
+    {
+      "id": "uinp-609c55c8cf0796482801",
+      "year": 1850,
+      "event": "народився Остап Терлецький, публіцист",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/5/1850-narodyvsya-ostap-terleckyy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/5/1850-narodyvsya-ostap-terleckyy"
+      ]
+    },
+    {
+      "id": "uinp-7a8dd428ca662d056d54",
+      "year": 1881,
+      "event": "народився Сергій Тимошенко, архітектор і державний діяч УНР",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/5/1881-narodyvsya-sergiy-tymoshenko-arhitektor-i-derzhavnyy-diyach-unr",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/5/1881-narodyvsya-sergiy-tymoshenko-arhitektor-i-derzhavnyy-diyach-unr"
+      ]
+    },
+    {
+      "id": "uinp-933646cbee416f406f81",
+      "year": 1926,
+      "event": "народилася Віра Ворскло, письменниця",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/5/1926-narodylasya-vira-vorsklo-pysmennycya",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/5/1926-narodylasya-vira-vorsklo-pysmennycya"
+      ]
+    },
+    {
+      "id": "jnsm-31a3d6b4c010fdb9f9f8",
+      "year": 2009,
+      "event": "Звільнення «Фаїни»",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0205N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0205N/"
+      ]
+    }
+  ],
+  "02-06": [
+    {
+      "id": "jnsm-8d8202762f5972e1b9d3",
+      "year": 1191,
+      "event": "Тевтонський орден",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0206P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0206P/"
+      ]
+    },
+    {
+      "id": "uinp-ae6423d9e94f5ea679fe",
+      "year": 1899,
+      "event": "народився Борис Ткаченко, мовознавець, жертва сталінського терору",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/6/1899-narodyvsya-borys-tkachenko-movoznavec-zhertva-stalinskogo-teroru",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/6/1899-narodyvsya-borys-tkachenko-movoznavec-zhertva-stalinskogo-teroru"
+      ]
+    },
+    {
+      "id": "uinp-bb11e0924d2fdf1d1c9a",
+      "year": 1914,
+      "event": "народився Омелян Антонович, правник, член ОУН, меценат, борець за незалежність України",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/6/1914-narodyvsya-omelyan-antonovych-mecenat-zasnovnyk-fundaciyi-imeni-omelyana-i-tetyany-antonovychiv",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/6/1914-narodyvsya-omelyan-antonovych-mecenat-zasnovnyk-fundaciyi-imeni-omelyana-i-tetyany-antonovychiv"
+      ]
+    },
+    {
+      "id": "uinp-f68cf29fd84f611cfe4e",
+      "year": 1920,
+      "event": "народився Василь Левкович, полковник УПА",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/6/1920-narodyvsya-vasyl-levkovych-polkovnyk-upa",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/6/1920-narodyvsya-vasyl-levkovych-polkovnyk-upa"
+      ]
+    },
+    {
+      "id": "jnsm-3f3856f9b193d657b83f",
+      "year": 1952,
+      "event": "Єлизавета II — королева Великої Британії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0206N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0206N/"
+      ]
+    },
+    {
+      "id": "jnsm-de47ea3c69777598c0ad",
+      "year": 1993,
+      "event": "Бельгія — федеративна держава",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0206M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0206M/"
+      ]
+    }
+  ],
+  "02-07": [
+    {
+      "id": "jnsm-644f581e85008b92dff9",
+      "year": 1483,
+      "event": "Перша книга українського автора",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0207N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0207N/"
+      ]
+    },
+    {
+      "id": "uinp-dee53d0db4ab2cdb4458",
+      "year": 1898,
+      "event": "народився Лев Окіншевич, історик",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/7/1898-narodyvsya-lev-okinshevych",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/7/1898-narodyvsya-lev-okinshevych"
+      ]
+    },
+    {
+      "id": "uinp-26d7d725368d7ed8c98c",
+      "year": 1933,
+      "event": "помер Микола Садовський (Тобілевич), корифей українського побутового театру",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/7/1933-pomer-mykola-sadovskyy-tobilevych-koryfey-ukrayinskogo-pobutovogo-teatru",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/7/1933-pomer-mykola-sadovskyy-tobilevych-koryfey-ukrayinskogo-pobutovogo-teatru"
+      ]
+    },
+    {
+      "id": "uinp-c85a261aed27783cef32",
+      "year": 1943,
+      "event": "перший бій УПА проти нацистських окупантів",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/7/1943-pershyy-biy-upa-proty-nacystskyh-okupantiv",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/7/1943-pershyy-biy-upa-proty-nacystskyh-okupantiv"
+      ]
+    },
+    {
+      "id": "uinp-092aa5cc7df0859c731b",
+      "year": 1966,
+      "event": "народився Ігор Пєвнєв, учасник російсько-української війни, нагороджений орденом Богдана Хмельницького III ступеня (посмертно).",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/7/1966-narodyvsya-igor-pyevnyev-uchasnyk-rosiysko-ukrayinskoyi-viyny-nagorodzhenyy-ordenom-bogdana-hmelnyckogo-iii-stupenya-posmertno",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/7/1966-narodyvsya-igor-pyevnyev-uchasnyk-rosiysko-ukrayinskoyi-viyny-nagorodzhenyy-ordenom-bogdana-hmelnyckogo-iii-stupenya-posmertno"
+      ]
+    },
+    {
+      "id": "jnsm-24b61e7dc7aad1959bb4",
+      "year": 1986,
+      "event": "Падіння диктатури Дювальє",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0207P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0207P/"
+      ]
+    },
+    {
+      "id": "jnsm-faf4264f46e0ca57f3ca",
+      "year": 1992,
+      "event": "Створення Європейського Союзу",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0207M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0207M/"
+      ]
+    }
+  ],
+  "02-08": [
+    {
+      "id": "jnsm-3b010c9085268b420449",
+      "year": 1250,
+      "event": "Битва при Ель-Мансурі",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0208Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0208Q/"
+      ]
+    },
+    {
+      "id": "jnsm-3acdd39949a166caeca9",
+      "year": 1725,
+      "event": "Катерина I — перша російська імператриця",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0208N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0208N/"
+      ]
+    },
+    {
+      "id": "uinp-786ae51f4ed8a3d9d3c5",
+      "year": 1822,
+      "event": "народився Опанас Маркович, етнограф, фольклорист",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/8/1822-narodyvsya-opanas-markovych-etnograf-folkloryst",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/8/1822-narodyvsya-opanas-markovych-etnograf-folkloryst"
+      ]
+    },
+    {
+      "id": "uinp-4e25cb28169d5fb25d26",
+      "year": 1850,
+      "event": "народився Вікентій Хвойка, археолог.",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/8/1850-narodyvsya-vikentiy-hvoyka-arheolog",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/8/1850-narodyvsya-vikentiy-hvoyka-arheolog"
+      ]
+    },
+    {
+      "id": "uinp-29155c3f53c8d2e3ab02",
+      "year": 1896,
+      "event": "народився Василь Бутенко, музеєзнавець, театральний оглядач",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/8/1896-narodyvsya-vasyl-butenko-muzeyeznavec-teatralnyy-oglyadach",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/8/1896-narodyvsya-vasyl-butenko-muzeyeznavec-teatralnyy-oglyadach"
+      ]
+    },
+    {
+      "id": "jnsm-43eb66a4d552fb1ad769",
+      "year": 1904,
+      "event": "Початок Російсько-японської війни",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0208M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0208M/"
+      ]
+    },
+    {
+      "id": "uinp-843e9f1cc9b7c2039df0",
+      "year": 1925,
+      "event": "народився Віктор Зарецький, художник",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/8/1925-narodyvsya-viktor-zareckyy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/8/1925-narodyvsya-viktor-zareckyy"
+      ]
+    },
+    {
+      "id": "jnsm-79a38bb29974306f7a77",
+      "year": 1963,
+      "event": "Воєнний переворот в Іраку",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0208P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0208P/"
+      ]
+    }
+  ],
+  "02-09": [
+    {
+      "id": "jnsm-c89b4503627c328cdd04",
+      "year": 1649,
+      "event": "Страта Карла І Стюарта",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0209T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0209T/"
+      ]
+    },
+    {
+      "id": "uinp-6e6e40046b8034bc966c",
+      "year": 1826,
+      "event": "народився Костянтин Трутовський, художник",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/9/1826-narodyvsya-kostyantyn-trutovskyy-hudozhnyk",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/9/1826-narodyvsya-kostyantyn-trutovskyy-hudozhnyk"
+      ]
+    },
+    {
+      "id": "jnsm-d26f9dda7342af0ab3d2",
+      "year": 1900,
+      "event": "Кубок Девіса з тенісу",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0209M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0209M/"
+      ]
+    },
+    {
+      "id": "jnsm-3e63174502b39ab78f2b",
+      "year": 1918,
+      "event": "Берестейський мирний договір",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0209P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0209P/"
+      ]
+    },
+    {
+      "id": "jnsm-dbe64e8c63e13448760e",
+      "year": 1918,
+      "event": "Взяття Києва військами радянської Росії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0209Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0209Q/"
+      ]
+    },
+    {
+      "id": "uinp-dd677bf7c592333e946f",
+      "year": 1918,
+      "event": "підписання Брест-Литовського мирного договору",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/9/1918-brest-lytovskyy-myrnyy-dogovir",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/9/1918-brest-lytovskyy-myrnyy-dogovir"
+      ]
+    },
+    {
+      "id": "uinp-2867daceab4c3cb3b994",
+      "year": 1923,
+      "event": "повстання холодноярців",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/9/1923-povstannya-holodnoyarciv-u-lukyanivskiy-vyaznyci",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/9/1923-povstannya-holodnoyarciv-u-lukyanivskiy-vyaznyci"
+      ]
+    },
+    {
+      "id": "jnsm-1941e30bee52c62442a1",
+      "year": 1950,
+      "event": "«Полювання на відьом» Джозефа Маккарті",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0209N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0209N/"
+      ]
+    },
+    {
+      "id": "uinp-138f837480a4cb553e46",
+      "year": 1963,
+      "event": "до Риму прибув Йосиф Сліпий",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/9/1963-do-rymu-prybuv-yosyf-slipyy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/9/1963-do-rymu-prybuv-yosyf-slipyy"
+      ]
+    }
+  ],
+  "02-10": [
+    {
+      "id": "jnsm-bf03371d201cd8edb0c1",
+      "year": 1258,
+      "event": "Монгольське завоювання Багдада",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0210T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0210T/"
+      ]
+    },
+    {
+      "id": "jnsm-1221ff1d326c450ccd2c",
+      "year": 1763,
+      "event": "Закінчення Семилітньої війни",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0210M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0210M/"
+      ]
+    },
+    {
+      "id": "uinp-acc059969ea3164cf5fa",
+      "year": 1773,
+      "event": "народився Василь Каразін, вчений",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/10/1773-narodyvsya-vasyl-karazin-vchenyy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/10/1773-narodyvsya-vasyl-karazin-vchenyy"
+      ]
+    },
+    {
+      "id": "uinp-627195d55c4a3961b04e",
+      "year": 1895,
+      "event": "народився Василь Вишиваний, полковник Легіону Українських Січових стрільців",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/10/1895-narodyvsya-vasyl-vyshyvanyy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/10/1895-narodyvsya-vasyl-vyshyvanyy"
+      ]
+    },
+    {
+      "id": "uinp-78ea5d6e28663b3a1003",
+      "year": 1936,
+      "event": "народився Богдан Горинь, дисидент",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/10/1936-narodyvsya-bogdan-goryn-dysydent",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/10/1936-narodyvsya-bogdan-goryn-dysydent"
+      ]
+    },
+    {
+      "id": "jnsm-b6cdc45e57293232e030",
+      "year": 1940,
+      "event": "Створення Революційного Проводу ОУН",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0210Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0210Q/"
+      ]
+    },
+    {
+      "id": "uinp-ce52bffb54acd9de2157",
+      "year": 1940,
+      "event": "початок депортації населення із західних областей України",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/10/1940-pochatok-deportaciyi-nasaelennya-naselennya-iz-zahodu-ukrayiny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/10/1940-pochatok-deportaciyi-nasaelennya-naselennya-iz-zahodu-ukrayiny"
+      ]
+    },
+    {
+      "id": "jnsm-279d595519b527a8f25c",
+      "year": 1947,
+      "event": "Паризький мирний договір",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0210P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0210P/"
+      ]
+    },
+    {
+      "id": "uinp-04d8e41f78a421017a87",
+      "year": 1961,
+      "event": "народився Василь Карпенко, загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/10/1961-narodyvsya-vasyl-karpenko-uchasnyk-rosiysko-ukrayinskoyi-viyny-nagorodzhenyy-ordenom-bogdana-hmelnyckogo-iii-stupenya-posmertno",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/10/1961-narodyvsya-vasyl-karpenko-uchasnyk-rosiysko-ukrayinskoyi-viyny-nagorodzhenyy-ordenom-bogdana-hmelnyckogo-iii-stupenya-posmertno"
+      ]
+    },
+    {
+      "id": "uinp-5e4f43c15e73a374c1ec",
+      "year": 1977,
+      "event": "народився Іван Ступак, «Мажор», загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/10/1977-narodyvsya-ivan-stupak-mazhor-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/10/1977-narodyvsya-ivan-stupak-mazhor-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    },
+    {
+      "id": "jnsm-4054a2284d76ec66f24e",
+      "year": 1980,
+      "event": "«Кубик Рубіка»",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0210N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0210N/"
+      ]
+    }
+  ],
+  "02-11": [
+    {
+      "id": "jnsm-3be5790972ff998f84b4",
+      "year": -660,
+      "event": "Заснування Японської держави",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0211P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0211P/"
+      ]
+    },
+    {
+      "id": "uinp-0406940daf40399bcae0",
+      "year": 1865,
+      "event": "народився Василь Кульженко, видавець",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/11/1865-narodyvsya-vasyl-kulzhenko-vydavec",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/11/1865-narodyvsya-vasyl-kulzhenko-vydavec"
+      ]
+    },
+    {
+      "id": "uinp-0f03844f6517943baef0",
+      "year": 1900,
+      "event": "створено РУП-першу політичну партію Наддніпрянщини",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/11/1900-stvoreno-rup-pershu-politychnu-partiyu-naddnipryanshchyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/11/1900-stvoreno-rup-pershu-politychnu-partiyu-naddnipryanshchyny"
+      ]
+    },
+    {
+      "id": "uinp-049756becb43fbf3ec4a",
+      "year": 1919,
+      "event": "Симон Петлюра очолив Директорію УНР",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/11/1919-symon-petlyura-ocholyv-dyrektoriyu-unr",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/11/1919-symon-petlyura-ocholyv-dyrektoriyu-unr"
+      ]
+    },
+    {
+      "id": "jnsm-cb4d1d759bc0f16015da",
+      "year": 1929,
+      "event": "Латеранські угоди",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0211N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0211N/"
+      ]
+    },
+    {
+      "id": "uinp-9ef64c2a15268671574b",
+      "year": 1983,
+      "event": "народився Юрій Золотарьов, загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/11/1983-narodyvsya-yuriy-zolotarov-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/11/1983-narodyvsya-yuriy-zolotarov-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    },
+    {
+      "id": "uinp-4980622ed9f27ae11194",
+      "year": 1989,
+      "event": "утворення Товариства української мови імені Тараса Шевченка",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/11/1989-utvorennya-tovarystva-ukrayinskoyi-movy-imeni-tarasa-shevchenka",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/11/1989-utvorennya-tovarystva-ukrayinskoyi-movy-imeni-tarasa-shevchenka"
+      ]
+    },
+    {
+      "id": "jnsm-1c2bca8f07eb9febeca7",
+      "year": 1990,
+      "event": "Звільнення Нельсона Мандели",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0211M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0211M/"
+      ]
+    },
+    {
+      "id": "jnsm-65c27e797fed67717f2e",
+      "year": 1991,
+      "event": "Відновлення незалежності Литви",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0211Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0211Q/"
+      ]
+    }
+  ],
+  "02-12": [
+    {
+      "id": "jnsm-1ad64ed8317a63463dd8",
+      "year": 1429,
+      "event": "«Битва оселедців»",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0212M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0212M/"
+      ]
+    },
+    {
+      "id": "jnsm-dfe5af60a6927be5ced3",
+      "year": 1603,
+      "event": "Сьоґунат Едо",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0212N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0212N/"
+      ]
+    },
+    {
+      "id": "uinp-fc868d9bcaedaa719881",
+      "year": 1884,
+      "event": "народилася Наталія Полонська - Василенко",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/12/1884-narodylasya-nataliya-polonska-vasylenko",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/12/1884-narodylasya-nataliya-polonska-vasylenko"
+      ]
+    },
+    {
+      "id": "uinp-a357d3d288b43d172832",
+      "year": 1915,
+      "event": "народився Василь Бандера, член ОУН",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/12/1915-narodyvsya-vasyl-bandera-chlen-oun",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/12/1915-narodyvsya-vasyl-bandera-chlen-oun"
+      ]
+    },
+    {
+      "id": "jnsm-629809d75c9b93767132",
+      "year": 1918,
+      "event": "Проголошення Донецько-Криворізької республіки",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0212Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0212Q/"
+      ]
+    },
+    {
+      "id": "jnsm-6d3dafb85996676e0f85",
+      "year": 1920,
+      "event": "Підпорядкування УГА Червоній армії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0212T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0212T/"
+      ]
+    },
+    {
+      "id": "uinp-6460bd90a4d421bbfa2c",
+      "year": 1960,
+      "event": "запуск першого вітчизняного дослідницького ядерного реактора",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/12/1960-zapusk-pershogo-vitchyznyanogo-doslidnyckogo-yadernogo-reaktora",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/12/1960-zapusk-pershogo-vitchyznyanogo-doslidnyckogo-yadernogo-reaktora"
+      ]
+    },
+    {
+      "id": "uinp-914f78dd62660840dffd",
+      "year": 1971,
+      "event": "народився Валерій Юрченко, учасник російсько-української війни, нагороджений орденом Богдана Хмельницького ІІІ ступеня (посмертно)",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/12/1971-narodyvsya-valeriy-yurchenko-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/12/1971-narodyvsya-valeriy-yurchenko-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    },
+    {
+      "id": "uinp-389079f699337d4d104e",
+      "year": 1978,
+      "event": "народився Дмитро Мовчан, учасник російсько-української війни, нагороджений орденом Богдана Хмельницького ІІІ ступеня (посмертно)",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/12/1978-narodyvsya-dmytro-movchan-uchasnyk-rosiysko-ukrayinskoyi-viyny-nagorodzhenyy-ordenom-bogdana-hmelnyckogo-iii-stupenya-posmertno",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/12/1978-narodyvsya-dmytro-movchan-uchasnyk-rosiysko-ukrayinskoyi-viyny-nagorodzhenyy-ordenom-bogdana-hmelnyckogo-iii-stupenya-posmertno"
+      ]
+    },
+    {
+      "id": "jnsm-e09ec700641be083868b",
+      "year": 1991,
+      "event": "Відновлення Кримської автономії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0212U/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0212U/"
+      ]
+    },
+    {
+      "id": "jnsm-b9681fc10f50a8d59f57",
+      "year": 2002,
+      "event": "Суд над Слободаном Мілошевичем",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0212P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0212P/"
+      ]
+    }
+  ],
+  "02-13": [
+    {
+      "id": "jnsm-88d45e2acd94f5e68719",
+      "year": 1668,
+      "event": "Реставрація португальської монархії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0213P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0213P/"
+      ]
+    },
+    {
+      "id": "uinp-a84a533e248e3d8327dc",
+      "year": 1843,
+      "event": "народився Микола Вербицький, поет, педагог, громадський діяч",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/13/1843-narodyvsya-mykola-verbyckyy-poet-pedagog-gromadskyy-diyach",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/13/1843-narodyvsya-mykola-verbyckyy-poet-pedagog-gromadskyy-diyach"
+      ]
+    },
+    {
+      "id": "uinp-e6ddb0f65b2753db0843",
+      "year": 1909,
+      "event": "народився сценарист і кінорежисер Віктор Іванов",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/13/1909-narodyvsya-scenaryst-i-kinorezhyser-viktor-ivanov",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/13/1909-narodyvsya-scenaryst-i-kinorezhyser-viktor-ivanov"
+      ]
+    },
+    {
+      "id": "jnsm-1e30b8d491ee4cb050d8",
+      "year": 1919,
+      "event": "Другий уряд Директорії УНР",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0213Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0213Q/"
+      ]
+    },
+    {
+      "id": "jnsm-bcb3ba4c2f4c708969ed",
+      "year": 1945,
+      "event": "Бомбардування Дрездена",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0213M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0213M/"
+      ]
+    },
+    {
+      "id": "jnsm-5f9011708e10d6445b7c",
+      "year": 1960,
+      "event": "Операція «Блакитний тушканчик»",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0213N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0213N/"
+      ]
+    }
+  ],
+  "02-14": [
+    {
+      "id": "jnsm-d31f461d945e4ba224b0",
+      "year": -44,
+      "event": "Юлій Цезар — пожитттєвий диктатор",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0214Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0214Q/"
+      ]
+    },
+    {
+      "id": "jnsm-772c5f12b8688e7bd9d6",
+      "year": 269,
+      "event": "День Святого Валентина",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0214N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0214N/"
+      ]
+    },
+    {
+      "id": "jnsm-c3524d4ce3e71c3d824c",
+      "year": 1779,
+      "event": "Загибель Джеймса Кука",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0214M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0214M/"
+      ]
+    },
+    {
+      "id": "uinp-eb0426c728e20253d377",
+      "year": 1897,
+      "event": "народився Антін Кущинський, офіцер Армії УНР",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/14/1897-narodyvsya-antin-kushchynskyy-oficer-armiyi-unr",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/14/1897-narodyvsya-antin-kushchynskyy-oficer-armiyi-unr"
+      ]
+    },
+    {
+      "id": "uinp-6ff7a07ac5c02afb9ccc",
+      "year": 1915,
+      "event": "народилася Марія Руденко, майстриня, фольклористка",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/14/1915-narodylasya-mariya-rudenko-maystrynya-folklorystka",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/14/1915-narodylasya-mariya-rudenko-maystrynya-folklorystka"
+      ]
+    },
+    {
+      "id": "uinp-b77db3d074066f25f05b",
+      "year": 1965,
+      "event": "народився Сергій Шадських, загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/14/1965-narodyvsya-sergiy-shadskyh-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/14/1965-narodyvsya-sergiy-shadskyh-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    },
+    {
+      "id": "uinp-8a8ba952ea3b3f05feaf",
+      "year": 1971,
+      "event": "народився Олександр Штейко, загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/14/14-lyutogo-narodyvsya-oleksandr-shteyko-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/14/14-lyutogo-narodyvsya-oleksandr-shteyko-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    },
+    {
+      "id": "uinp-2d4d5a08d98c57895ce5",
+      "year": 1972,
+      "event": "народився Сергій Ніколаєв, військовий фотограф, Народний герой України (посмертно).",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/14/1972-narodyvsya-sergiy-nikolayev-viyskovyy-fotograf-narodnyy-geroy-ukrayiny-posmertno",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/14/1972-narodyvsya-sergiy-nikolayev-viyskovyy-fotograf-narodnyy-geroy-ukrayiny-posmertno"
+      ]
+    },
+    {
+      "id": "uinp-280548f350533fabb220",
+      "year": 1984,
+      "event": "народився Роман Радівілов «Гюрза», загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/14/1984-narodyvsya-roman-radivilov-gyurza-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/14/1984-narodyvsya-roman-radivilov-gyurza-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    },
+    {
+      "id": "jnsm-7145a643513a1b1dbfb8",
+      "year": 2010,
+      "event": "Віктор Янукович — Президент України",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0214P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0214P/"
+      ]
+    }
+  ],
+  "02-15": [
+    {
+      "id": "uinp-66ce56f18b0fb57aa6c3",
+      "year": 1866,
+      "event": "народився Гнат Житецький, історик",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/15/1866-narodyvsya-gnat-zhyteckyy-istoryk",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/15/1866-narodyvsya-gnat-zhyteckyy-istoryk"
+      ]
+    },
+    {
+      "id": "jnsm-058dd24248ee54e3a7c8",
+      "year": 1919,
+      "event": "Проскурівський погром",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0215Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0215Q/"
+      ]
+    },
+    {
+      "id": "jnsm-dbee9042665b07e9d04a",
+      "year": 1921,
+      "event": "Радянсько-грузинська війна",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0215P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0215P/"
+      ]
+    },
+    {
+      "id": "jnsm-5324c7fa4c570df95b81",
+      "year": 1942,
+      "event": "Падіння британського Сінгапуру",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0215N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0215N/"
+      ]
+    },
+    {
+      "id": "jnsm-2ce9e89614fe2d29f9c6",
+      "year": 1951,
+      "event": "Радянсько-польський обмін територіями",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0215T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0215T/"
+      ]
+    },
+    {
+      "id": "uinp-fa4308954c3b4eee6861",
+      "year": 1977,
+      "event": "народився Володимир Мамадалієв, загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/15/1977-narodyvsya-volodymyr-mamadaliyev-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/15/1977-narodyvsya-volodymyr-mamadaliyev-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    },
+    {
+      "id": "uinp-f0178698da07fb54c8c0",
+      "year": 1982,
+      "event": "народився Ігор Романцов, загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/15/1982-narodyvsya-igor-romancov-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/15/1982-narodyvsya-igor-romancov-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    },
+    {
+      "id": "uinp-6a090dc913528b880057",
+      "year": 1989,
+      "event": "виведення радянських військ із Афганістану",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/15/1989-zavershennya-vyvedennya-radyanskyh-viysk-iz-afganistanu",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/15/1989-zavershennya-vyvedennya-radyanskyh-viysk-iz-afganistanu",
+        "https://www.jnsm.com.ua/h/0215M/"
+      ]
+    }
+  ],
+  "02-16": [
+    {
+      "id": "jnsm-c757d149f2e3581f8460",
+      "year": 1154,
+      "event": "Битва над Серетом",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0216P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0216P/"
+      ]
+    },
+    {
+      "id": "uinp-3322c8ba75df94d7fd2b",
+      "year": 1813,
+      "event": "народився Семен Гулак-Артемовський, фундатор української опери",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/16/1813-narodyvsya-semen-gulak-artemovskyy-fundator-ukrayinskoyi-opery",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/16/1813-narodyvsya-semen-gulak-artemovskyy-fundator-ukrayinskoyi-opery"
+      ]
+    },
+    {
+      "id": "uinp-99fb01b769491f154d87",
+      "year": 1877,
+      "event": "народився Микола Макаренко, археолог, мистецтвознавець",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/16/1877-narodyvsya-mykola-makarenko",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/16/1877-narodyvsya-mykola-makarenko"
+      ]
+    },
+    {
+      "id": "uinp-446bb31a1c30b533a503",
+      "year": 1879,
+      "event": "народився письменник і художник, член Центральної Ради Василь Королів-Старий",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/16/1879-narodyvsya-pysmennyk-i-hudozhnyk-odyn-iz-chleniv-centralnoyi-rady-vasyl-koroliv-staryy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/16/1879-narodyvsya-pysmennyk-i-hudozhnyk-odyn-iz-chleniv-centralnoyi-rady-vasyl-koroliv-staryy"
+      ]
+    },
+    {
+      "id": "jnsm-c1a08b8054274ee71b78",
+      "year": 1918,
+      "event": "Незалежність Литви",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0216N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0216N/"
+      ]
+    },
+    {
+      "id": "jnsm-d23b6e77ed6f324e581e",
+      "year": 1919,
+      "event": "Померла Віра Холодна",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0216Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0216Q/"
+      ]
+    },
+    {
+      "id": "jnsm-152b79208a5e8a328fbc",
+      "year": 1979,
+      "event": "Bee Gees — лауреат «Греммі»",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0216M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0216M/"
+      ]
+    }
+  ],
+  "02-17": [
+    {
+      "id": "jnsm-0f17c805777200c1a6b8",
+      "year": 1454,
+      "event": "«Бенкет Фазана» Філіпа Доброго",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0217T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0217T/"
+      ]
+    },
+    {
+      "id": "jnsm-eb823a595ed17ec70531",
+      "year": 1461,
+      "event": "Друга битва при Сент-Олбансі",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0217U/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0217U/"
+      ]
+    },
+    {
+      "id": "jnsm-2c772d8f5af11c18bc84",
+      "year": 1600,
+      "event": "Страта Джордано Бруно",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0217N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0217N/"
+      ]
+    },
+    {
+      "id": "jnsm-0935d9951e621809713e",
+      "year": 1720,
+      "event": "Австро-савойський обмін Сицилії і Сардинії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0217Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0217Q/"
+      ]
+    },
+    {
+      "id": "uinp-fc9a3bf581f4ce2d1dce",
+      "year": 1892,
+      "event": "народився Йосип Сліпий",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/17/1892-narodyvsya-yosyp-slipyy",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/17/1892-narodyvsya-yosyp-slipyy"
+      ]
+    },
+    {
+      "id": "uinp-bf86c0cbe71da265b110",
+      "year": 1900,
+      "event": "народилася Оксана Петрусенко, видатна співачка",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/17/1900-narodylasya-oksana-petrusenko-vydatna-spivachka",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/17/1900-narodylasya-oksana-petrusenko-vydatna-spivachka"
+      ]
+    },
+    {
+      "id": "uinp-0137be7bcd7f96e63a6d",
+      "year": 1920,
+      "event": "народився Василь Порик, учасник Руху Опору у Франції в роки Другої світової війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/17/1920-narodyvsya-vasyl-poryk-uchasnyk-ruhu-oporu-u-franciyi-v-roky-drugoyi-svitovoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/17/1920-narodyvsya-vasyl-poryk-uchasnyk-ruhu-oporu-u-franciyi-v-roky-drugoyi-svitovoyi-viyny"
+      ]
+    },
+    {
+      "id": "uinp-8a38ac8eb63a0b30e184",
+      "year": 1943,
+      "event": "почала роботу Третя конференція ОУН(б)",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/17/1943-pochala-robotu-tretya-konferenciya-ounb",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/17/1943-pochala-robotu-tretya-konferenciya-ounb"
+      ]
+    },
+    {
+      "id": "jnsm-192684b4563106856dea",
+      "year": 1979,
+      "event": "Китайсько-в'єтнамська війна",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0217M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0217M/"
+      ]
+    },
+    {
+      "id": "uinp-80a4dc250b9accc348e0",
+      "year": 1989,
+      "event": "народився Тарас Карпа («Пегас»), загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/17/1989-narodyvsya-taras-karpa-pegas-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/17/1989-narodyvsya-taras-karpa-pegas-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    },
+    {
+      "id": "jnsm-454c7ff3e3a0e9766822",
+      "year": 2008,
+      "event": "Незалежність Косова",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0217P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0217P/"
+      ]
+    }
+  ],
+  "02-18": [
+    {
+      "id": "jnsm-ba96fe1e6cf5b12f14b7",
+      "year": 1405,
+      "event": "Смерть Тамерлана",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0218P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0218P/"
+      ]
+    },
+    {
+      "id": "jnsm-8bf025cee16bf1694127",
+      "year": 1564,
+      "event": "Помер Мікеланджело Буонарроті",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0218M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0218M/"
+      ]
+    },
+    {
+      "id": "jnsm-65f1b1ccbdc5f9d0fcd7",
+      "year": 1587,
+      "event": "Страта Марії Стюарт",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0218Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0218Q/"
+      ]
+    },
+    {
+      "id": "uinp-f15ac4a2210aae6459de",
+      "year": 1855,
+      "event": "народився Левко Симиренко, помолог",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/18/1855-narodyvsya-levko-symyrenko-pomolog",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/18/1855-narodyvsya-levko-symyrenko-pomolog"
+      ]
+    },
+    {
+      "id": "uinp-bc66cf0365df4be9c92f",
+      "year": 1856,
+      "event": "народилася Софія Русова, педагогиня",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/18/1856-narodylasya-sofiya-rusova",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/18/1856-narodylasya-sofiya-rusova"
+      ]
+    },
+    {
+      "id": "jnsm-7687ce6877225fbd27e7",
+      "year": 1930,
+      "event": "Відкриття Плутона",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0218N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0218N/"
+      ]
+    },
+    {
+      "id": "uinp-12ee82d3dd40735f175b",
+      "year": 1952,
+      "event": "народився Джеймс Мейс, американський історик, дослідник Голодомору в Україні",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/18/1952-narodyvsya-dzheyms-meys-amerykanskyy-istoryk-doslidnyk-golodomoru-v-ukrayini",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/18/1952-narodyvsya-dzheyms-meys-amerykanskyy-istoryk-doslidnyk-golodomoru-v-ukrayini"
+      ]
+    },
+    {
+      "id": "uinp-08d61c6300de224c2928",
+      "year": 1988,
+      "event": "народився Олексій Ярмолюк, загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/18/1988-narodyvsya-oleksiy-yarmolyuk-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/18/1988-narodyvsya-oleksiy-yarmolyuk-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    },
+    {
+      "id": "uinp-fcfead9e658f0a2cb8f6",
+      "year": 1989,
+      "event": "народився Тарас Матвіїв, Герой України (посмертно)",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/18/1989-narodyvsya-taras-matviyiv-geroy-ukrayiny-posmertno",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/18/1989-narodyvsya-taras-matviyiv-geroy-ukrayiny-posmertno"
+      ]
+    }
+  ],
+  "02-19": [
+    {
+      "id": "uinp-e5f980067e4634088055",
+      "year": 1847,
+      "event": "народився Олександр Русов",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/19/1847-narodyvsya-oleksandr-rusov",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/19/1847-narodyvsya-oleksandr-rusov"
+      ]
+    },
+    {
+      "id": "jnsm-2753c3a656928f8cc4e6",
+      "year": 1915,
+      "event": "Битва при Галліполі",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0219P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0219P/"
+      ]
+    },
+    {
+      "id": "jnsm-25c6be8f93435b254465",
+      "year": 1954,
+      "event": "Входження Криму до складу УРСР",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0219N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0219N/"
+      ]
+    },
+    {
+      "id": "jnsm-61ee28a7201a1ecc3710",
+      "year": 1992,
+      "event": "Тризуб — Малий герб України",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0219T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0219T/"
+      ]
+    },
+    {
+      "id": "jnsm-80ac856c94aafe05a1e0",
+      "year": 1997,
+      "event": "Смерть Ден Сяопіна",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0219M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0219M/"
+      ]
+    },
+    {
+      "id": "jnsm-06f8aa87f1131b44ed2a",
+      "year": 1999,
+      "event": "Арешт Павла Лазаренка",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0219Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0219Q/"
+      ]
+    }
+  ],
+  "02-20": [
+    {
+      "id": "jnsm-424114335e265e31d6ef",
+      "year": 1054,
+      "event": "Помер Ярослав Мудрий",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0220N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0220N/"
+      ]
+    },
+    {
+      "id": "uinp-061e3a21819fafac318b",
+      "year": 1855,
+      "event": "народилася Ганна Затиркевич-Карпинська, актриса",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/1855-narodylasya-ganna-zatyrkevych-karpynska-aktrysa",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/1855-narodylasya-ganna-zatyrkevych-karpynska-aktrysa"
+      ]
+    },
+    {
+      "id": "jnsm-d806913c02f1ea8e8c14",
+      "year": 1872,
+      "event": "Відкриття музею мистецтв Метрополітен",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0220T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0220T/"
+      ]
+    },
+    {
+      "id": "uinp-1277a8986fc4461be417",
+      "year": 1885,
+      "event": "народився Дмитро Абриньба, військовий діяч часів Української Центральної Ради",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/1885-narodyvsya-dmytro-abrynba-viyskovyy-diyach-chasiv-ukrayinskoyi-centralnoyi-rady",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/1885-narodyvsya-dmytro-abrynba-viyskovyy-diyach-chasiv-ukrayinskoyi-centralnoyi-rady"
+      ]
+    },
+    {
+      "id": "uinp-bae891ea57d80a8d34ff",
+      "year": 1887,
+      "event": "народився Олександр Удовиченко",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/1887-narodyvsya-oleksandr-udovychenko",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/1887-narodyvsya-oleksandr-udovychenko"
+      ]
+    },
+    {
+      "id": "uinp-39927f9a5c3b2f668262",
+      "year": 1905,
+      "event": "народився Улас Самчук, письменник",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/1905-narodyvsya-ulas-samchuk-pysmennyk",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/1905-narodyvsya-ulas-samchuk-pysmennyk"
+      ]
+    },
+    {
+      "id": "uinp-085de6fe43b0c927affa",
+      "year": 1921,
+      "event": "народився Микола Савченко, командир сотні УПА «Східняки»",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/1921-narodyvsya-mykola-savchenko-komandyr-sotni-upa-shidnyaky",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/1921-narodyvsya-mykola-savchenko-komandyr-sotni-upa-shidnyaky"
+      ]
+    },
+    {
+      "id": "uinp-c72457da32b2fca3f284",
+      "year": 1925,
+      "event": "народився Віктор Свобода – мовознавець, правозахисник, україніст",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/1925-narodyvsya-viktor-svoboda-movoznavec-pravozahysnyk-ukrayinist",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/1925-narodyvsya-viktor-svoboda-movoznavec-pravozahysnyk-ukrayinist"
+      ]
+    },
+    {
+      "id": "jnsm-159a9a8057ced8daa5bd",
+      "year": 1962,
+      "event": "Політ навколо Землі першого американця",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0220M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0220M/"
+      ]
+    },
+    {
+      "id": "uinp-37b916a24613d473ce23",
+      "year": 1964,
+      "event": "народився Микола Будз («Яхад»), загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/1964-narodyvsya-mykola-budz-yahad-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/1964-narodyvsya-mykola-budz-yahad-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    },
+    {
+      "id": "uinp-648aaf9499de9bd7d308",
+      "year": 1965,
+      "event": "народився Віталій Постолакі («Апостол».), загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/1965-narodyvsya-vitaliy-postolaki-apostol-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/1965-narodyvsya-vitaliy-postolaki-apostol-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    },
+    {
+      "id": "jnsm-988af453a2c44b5641e4",
+      "year": 1988,
+      "event": "Карабаський конфлікт",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0220P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0220P/"
+      ]
+    },
+    {
+      "id": "uinp-7b8c2a877aed97a5d3af",
+      "year": 1989,
+      "event": "народився Максим Сенкевич, загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/1989-narodyvsya-maksym-senkevych-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/1989-narodyvsya-maksym-senkevych-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    },
+    {
+      "id": "jnsm-08b88e6a2c837a0d14bd",
+      "year": 2014,
+      "event": "Початок російської окупації Криму",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0220Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0220Q/"
+      ]
+    },
+    {
+      "id": "uinp-46854fa9546a41bd6b1c",
+      "year": "Рік не зазначено",
+      "event": "День Героїв Небесної Сотні",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/den-geroyiv-nebesnoyi-sotni",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/20/den-geroyiv-nebesnoyi-sotni"
+      ]
+    }
+  ],
+  "02-21": [
+    {
+      "id": "jnsm-366019763029c653c446",
+      "year": 1700,
+      "event": "Початок Великої Північної війни",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0221N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0221N/"
+      ]
+    },
+    {
+      "id": "jnsm-39c9944819b52fd912e8",
+      "year": 1804,
+      "event": "Перша подорож залізницею на паровозі",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0221P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0221P/"
+      ]
+    },
+    {
+      "id": "jnsm-ffa147860696762de0d3",
+      "year": 1848,
+      "event": "«Маніфест Комуністичної партії»",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0221Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0221Q/"
+      ]
+    },
+    {
+      "id": "uinp-3f624fc491070d5b4592",
+      "year": 1883,
+      "event": "народився Никифор Григоріїв, член Центральної Ради, перший директор Української служби «Голосу Америки».",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/21/1883-narodyvsya-nykyfor-grygoriyiv-chlen-centralnoyi-rady-pershyy-dyrektor-ukrayinskoyi-sluzhby-golosu-ameryky",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/21/1883-narodyvsya-nykyfor-grygoriyiv-chlen-centralnoyi-rady-pershyy-dyrektor-ukrayinskoyi-sluzhby-golosu-ameryky"
+      ]
+    },
+    {
+      "id": "jnsm-3d425a4645efb31cd90e",
+      "year": 1916,
+      "event": "Битва під Верденом",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0221M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0221M/"
+      ]
+    },
+    {
+      "id": "uinp-3d0d4a026256029e19c4",
+      "year": 1989,
+      "event": "21 лютого, народився Сергій Лимарь, загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/21/1989-21-lyutogo-narodyvsya-sergiy-lymar-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/21/1989-21-lyutogo-narodyvsya-sergiy-lymar-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    }
+  ],
+  "02-22": [
+    {
+      "id": "jnsm-156434bc16ec53f5f082",
+      "year": 1371,
+      "event": "Роберт II — перший Стюарт на престолі Шотландії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0222P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0222P/"
+      ]
+    },
+    {
+      "id": "jnsm-858ac96a6016709dfb99",
+      "year": 1512,
+      "event": "Помер Амеріго Веспуччі",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0222M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0222M/"
+      ]
+    },
+    {
+      "id": "uinp-71ffe0300e4ec89750ec",
+      "year": 1938,
+      "event": "народився Олександр Григоренко",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/22/1938-narodyvsya-oleksandr-grygorenko",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/22/1938-narodyvsya-oleksandr-grygorenko"
+      ]
+    },
+    {
+      "id": "jnsm-1d9de6b99a13b5b626fb",
+      "year": 2014,
+      "event": "Олександр Турчинов — голова Верховної Ради",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0222Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0222Q/"
+      ]
+    },
+    {
+      "id": "jnsm-5ed06681fecea35f6227",
+      "year": 2014,
+      "event": "Падіння Віктора Януковича",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0222N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0222N/"
+      ]
+    }
+  ],
+  "02-23": [
+    {
+      "id": "jnsm-4b36ee84cd751732697e",
+      "year": 303,
+      "event": "«Велике гоніння» на християн",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0223N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0223N/"
+      ]
+    },
+    {
+      "id": "jnsm-93156ee33ba57f0a7bf1",
+      "year": 1689,
+      "event": "Вільгельм III Оранський — король Англії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0223Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0223Q/"
+      ]
+    },
+    {
+      "id": "uinp-935813ce06995d6bfe68",
+      "year": 1879,
+      "event": "народився Казимир Малевич",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/23/1879-narodyvsya-kazymyr-malevych",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/23/1879-narodyvsya-kazymyr-malevych"
+      ]
+    },
+    {
+      "id": "jnsm-930fae15c3e1bd29c985",
+      "year": 1893,
+      "event": "Патент на дизельний двигун",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0223M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0223M/"
+      ]
+    },
+    {
+      "id": "uinp-ea23e94258634113614b",
+      "year": 1901,
+      "event": "народився Леонід Перфецький, художник-баталіст, офіцер Армії УНР.",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/23/1901-narodyvsya-leonid-perfeckyy-hudozhnyk-batalist-oficer-armiyi-unr",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/23/1901-narodyvsya-leonid-perfeckyy-hudozhnyk-batalist-oficer-armiyi-unr"
+      ]
+    },
+    {
+      "id": "uinp-a99f519e9b017768fd65",
+      "year": 1919,
+      "event": "народився Петро Федун, політвиховник підрозділів УПА",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/23/1919-narodyvsya-petro-fedun-politvyhovnyk-pidrozdiliv-upa",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/23/1919-narodyvsya-petro-fedun-politvyhovnyk-pidrozdiliv-upa"
+      ]
+    },
+    {
+      "id": "jnsm-3d6eae294d276cf185c7",
+      "year": 1944,
+      "event": "Депортація чеченців та інгушів",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0223P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0223P/"
+      ]
+    },
+    {
+      "id": "uinp-fb4235d87e1eb6620ca9",
+      "year": 1977,
+      "event": "народився В’ячеслав Уткін, загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/23/1977-narodyvsya-vyacheslav-utkin-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/23/1977-narodyvsya-vyacheslav-utkin-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    }
+  ],
+  "02-24": [
+    {
+      "id": "jnsm-f36544726deb6502d9f7",
+      "year": 1525,
+      "event": "Битва при Павії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0224Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0224Q/"
+      ]
+    },
+    {
+      "id": "jnsm-672e08e0500fe928fd4e",
+      "year": 1530,
+      "event": "Останнє папське благословення римським імператорам",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0224P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0224P/"
+      ]
+    },
+    {
+      "id": "uinp-3f8b646f9d1caa1d3de8",
+      "year": 1865,
+      "event": "народився Іван Липа, лікар, письменник, політичний діяч",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/24/1865-narodyvsya-ivan-lypa-likar-pysmennyk-politychnyy-diyach",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/24/1865-narodyvsya-ivan-lypa-likar-pysmennyk-politychnyy-diyach"
+      ]
+    },
+    {
+      "id": "uinp-464ff3bfe4469dc4cd7b",
+      "year": 1910,
+      "event": "народився Василь Сидор, полковник УПА",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/24/1910-narodyvsya-vasyl-sydor-polkovnyk-upa",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/24/1910-narodyvsya-vasyl-sydor-polkovnyk-upa"
+      ]
+    },
+    {
+      "id": "uinp-2057cca5cff7e8e41ea7",
+      "year": 1922,
+      "event": "народилася Наталія Іщук, літературознавиця",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/24/1922-narodylasya-nataliya-ishchuk",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/24/1922-narodylasya-nataliya-ishchuk"
+      ]
+    },
+    {
+      "id": "uinp-d4663ffc223252add419",
+      "year": 1981,
+      "event": "народився Володимир Шкіра, загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/24/24-lyutogo-narodyvsya-volodymyr-shkira-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/24/24-lyutogo-narodyvsya-volodymyr-shkira-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    },
+    {
+      "id": "jnsm-b9a132f9809febbc641b",
+      "year": 1991,
+      "event": "Війна у Перській затоці",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0224M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0224M/"
+      ]
+    },
+    {
+      "id": "jnsm-49ff80947e3139d0b237",
+      "year": 2008,
+      "event": "Відставка Фіделя Кастро",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0224N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0224N/"
+      ]
+    },
+    {
+      "id": "uinp-aa1475d3483d2505f952",
+      "year": 2022,
+      "event": "початок повномасштабного вторгнення РФ в Україну",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/24/2022-pochatok-povnomasshtabnogo-vtorgnennya-rf-v-ukrayinu",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/24/2022-pochatok-povnomasshtabnogo-vtorgnennya-rf-v-ukrayinu"
+      ]
+    }
+  ],
+  "02-25": [
+    {
+      "id": "jnsm-eefe271b38fdd4d0e7c7",
+      "year": 1848,
+      "event": "Друга Французька Республіка",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0225P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0225P/"
+      ]
+    },
+    {
+      "id": "uinp-5466b4794b2e94fc6600",
+      "year": 1861,
+      "event": "народився Яків Жарко, письменник, актор, діяч народницького руху",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/25/1861-narodyvsya-yakiv-zharko-pysmennyk-aktor-diyach-narodnyckogo-ruhu",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/25/1861-narodyvsya-yakiv-zharko-pysmennyk-aktor-diyach-narodnyckogo-ruhu"
+      ]
+    },
+    {
+      "id": "uinp-a73aa6f0cdff3d299cb9",
+      "year": 1871,
+      "event": "народилася Леся Українка, поетеса",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/25/1871-narodylasya-lesya-ukrayinka-poetesa",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/25/1871-narodylasya-lesya-ukrayinka-poetesa"
+      ]
+    },
+    {
+      "id": "uinp-79d3600386af9b848bed",
+      "year": 1887,
+      "event": "народився Лесь Курбас",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/25/1887-narodyvsya-les-kurbas",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/25/1887-narodyvsya-les-kurbas"
+      ]
+    },
+    {
+      "id": "jnsm-eef896fcf6404c69ca1c",
+      "year": 1918,
+      "event": "Введення в Україні Григоріанського календаря",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0225T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0225T/"
+      ]
+    },
+    {
+      "id": "jnsm-4916d3c972b1a48aa9f2",
+      "year": 1948,
+      "event": "Переворот в Чехословаччині",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0225Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0225Q/"
+      ]
+    },
+    {
+      "id": "jnsm-7930472720c5712f60b6",
+      "year": 1956,
+      "event": "Виступ Хрущова на XX з'їзді КПРС",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0225N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0225N/"
+      ]
+    },
+    {
+      "id": "jnsm-c7dc455a43624429e825",
+      "year": 1964,
+      "event": "Перший професійний титул Кассіуса Клея",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0225M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0225M/"
+      ]
+    },
+    {
+      "id": "uinp-bfdb67a2cd909a62c647",
+      "year": 1986,
+      "event": "народилася Клавдія Ситник, загибла героїня російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/25/1986-narodylasya-klavdiya-sytnyk-zagybla-geroyinya-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/25/1986-narodylasya-klavdiya-sytnyk-zagybla-geroyinya-rosiysko-ukrayinskoyi-viyny"
+      ]
+    },
+    {
+      "id": "uinp-be340d5988785d9c7564",
+      "year": 1991,
+      "event": "народився Віталій Бєліков, загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/25/1991-narodyvsya-vitaliy-byelikov-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/25/1991-narodyvsya-vitaliy-byelikov-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    }
+  ],
+  "02-26": [
+    {
+      "id": "jnsm-8b1924177854dcf13b77",
+      "year": 1606,
+      "event": "Відкриття Австралії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0226N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0226N/"
+      ]
+    },
+    {
+      "id": "jnsm-cfaa603f2160dc8ded12",
+      "year": 1730,
+      "event": "Анна Іванівна — російська імператриця",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0226P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0226P/"
+      ]
+    },
+    {
+      "id": "uinp-c7e32bc9b423f4f34b2e",
+      "year": 1913,
+      "event": "народилася Дарія Ребет, публіцистка, політична діячка",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/26/1913-narodylasya-dariya-rebet",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/26/1913-narodylasya-dariya-rebet"
+      ]
+    },
+    {
+      "id": "jnsm-479ffcf68d154ed785d8",
+      "year": 1939,
+      "event": "Розстріл Постишева, Косіора і Чубаря",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0226Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0226Q/"
+      ]
+    },
+    {
+      "id": "uinp-f55d54fd46d72e7b9c28",
+      "year": 1986,
+      "event": "народився Cергій Цимбал, («Легіонер»), Герой України (посмертно)",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/26/1986-narodyvsya-cergiy-cymbal-legioner-geroy-ukrayiny-posmertno",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/26/1986-narodyvsya-cergiy-cymbal-legioner-geroy-ukrayiny-posmertno"
+      ]
+    },
+    {
+      "id": "uinp-fe45d79a0bedd403f9b8",
+      "year": 1988,
+      "event": "народився Володимир Кандела, загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/26/1988-narodyvsya-volodymyr-kandela-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/26/1988-narodyvsya-volodymyr-kandela-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    },
+    {
+      "id": "jnsm-5ed7f3f94bcf5640eb7a",
+      "year": 1994,
+      "event": "Перше олімпійське золото незалежної України",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0226M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0226M/"
+      ]
+    },
+    {
+      "id": "uinp-03b1497fdcd92cb49b04",
+      "year": "Рік не зазначено",
+      "event": "День спротиву окупації Автономної Республіки Крим та міста Севастополя",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/26/den-sprotyvu-okupaciyi-avtonomnoyi-respubliky-krym-ta-mista-sevastopolya",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/26/den-sprotyvu-okupaciyi-avtonomnoyi-respubliky-krym-ta-mista-sevastopolya"
+      ]
+    }
+  ],
+  "02-27": [
+    {
+      "id": "jnsm-b293f6dad91f4426e366",
+      "year": 380,
+      "event": "Християнство — державна релігія Римської імперії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0227P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0227P/"
+      ]
+    },
+    {
+      "id": "jnsm-d603dd741f5c7320cc2c",
+      "year": 1594,
+      "event": "Коронація Генріха IV Бурбона",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0227N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0227N/"
+      ]
+    },
+    {
+      "id": "uinp-dca3aba73f8aa0db4c28",
+      "year": 1893,
+      "event": "народився Валентин Отамановський, історик, громадський і політичний діяч",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/27/1893-narodyvsya-valentyn-otamanovskyy-istoryk-gromadskyy-i-politychnyy-diyach",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/27/1893-narodyvsya-valentyn-otamanovskyy-istoryk-gromadskyy-i-politychnyy-diyach"
+      ]
+    },
+    {
+      "id": "jnsm-c679fcfae9314c434c09",
+      "year": 1947,
+      "event": "Лазар Каганович — перший секретар ЦК КП(б) України",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0227T/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0227T/"
+      ]
+    },
+    {
+      "id": "jnsm-d64dae5f4d5297dbf3a5",
+      "year": 1963,
+      "event": "Порятунок Пізанської башти",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0227M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0227M/"
+      ]
+    },
+    {
+      "id": "uinp-769a19964f65fde202a0",
+      "year": 1987,
+      "event": "народився Олександр Петрищук, загиблий герой російсько-української війни",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/27/1987-narodyvsya-oleksandr-petryshchuk-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/27/1987-narodyvsya-oleksandr-petryshchuk-zagyblyy-geroy-rosiysko-ukrayinskoyi-viyny"
+      ]
+    },
+    {
+      "id": "uinp-4659676084d2a34c4169",
+      "year": 1989,
+      "event": "народився Юрій Дяковський, Герой України (посмертно)",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/27/1989-narodyvsya-yuriy-dyakovskyy-geroy-ukrayiny-posmertno",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/27/1989-narodyvsya-yuriy-dyakovskyy-geroy-ukrayiny-posmertno"
+      ]
+    },
+    {
+      "id": "jnsm-a60a9879c52c44b92972",
+      "year": 2014,
+      "event": "Арсеній Яценюк — прем'єр-міністр України",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0227Q/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0227Q/"
+      ]
+    }
+  ],
+  "02-28": [
+    {
+      "id": "jnsm-04c4f87333490c170b82",
+      "year": -202,
+      "event": "Династія Хань",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0228N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0228N/"
+      ]
+    },
+    {
+      "id": "jnsm-1623713196797494a933",
+      "year": 1525,
+      "event": "Страта останнього імператора ацтеків",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0228P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0228P/"
+      ]
+    },
+    {
+      "id": "uinp-2355253ac4d19324882a",
+      "year": 1830,
+      "event": "народився Григорій Ге, державний та громадський діяч",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/28/3390",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/28/3390"
+      ]
+    },
+    {
+      "id": "uinp-39460310d816c759fe61",
+      "year": 1857,
+      "event": "народився Овксентій Корчак-Чепурківський, лікар-гігієніст, міністр народного здоров’я УНР",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/28/1857-narodyvsya-ovksentiy-korchak-chepurkivskyy-likar-gigiyenist-ministr-narodnogo-zdorovya-unr",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/28/1857-narodyvsya-ovksentiy-korchak-chepurkivskyy-likar-gigiyenist-ministr-narodnogo-zdorovya-unr"
+      ]
+    },
+    {
+      "id": "uinp-6ad72242dd128ccf2dfc",
+      "year": 1889,
+      "event": "народився Павло Шандрук, генерал-хорунжий армії УНР",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/28/1889-narodyvsya-general-horunzhyy-armiyi-unr-pavlo-shandruk",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/28/1889-narodyvsya-general-horunzhyy-armiyi-unr-pavlo-shandruk"
+      ]
+    },
+    {
+      "id": "uinp-3e5d24184d613f25d098",
+      "year": 1938,
+      "event": "народився Стефан Турчак, диригент",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/28/1938-narodyvsya-stefan-turchak",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/28/1938-narodyvsya-stefan-turchak"
+      ]
+    },
+    {
+      "id": "jnsm-6736ca6e8eae291fc280",
+      "year": 1994,
+      "event": "Війна НАТО проти Югославії",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0228M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0228M/"
+      ]
+    }
+  ],
+  "02-29": [
+    {
+      "id": "jnsm-718b2848a5cf2c7de3a4",
+      "year": -42,
+      "event": "Перша поява 29 лютого у календарі",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0229M/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0229M/"
+      ]
+    },
+    {
+      "id": "jnsm-2143346d7ab4bb670108",
+      "year": 1324,
+      "event": "Створення Сардинського королівства",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0229P/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0229P/"
+      ]
+    },
+    {
+      "id": "uinp-efe0cbd1e25b285e16ab",
+      "year": 1393,
+      "event": "надання місту Жидачів магдебурзького права",
+      "category": "ukraine",
+      "source": "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/29/1393-nadannya-mistu-zhydachiv-magdeburzkogo-prava",
+      "sources": [
+        "https://uinp.gov.ua/istorychnyy-kalendar/lyutyy/29/1393-nadannya-mistu-zhydachiv-magdeburzkogo-prava"
+      ]
+    },
+    {
+      "id": "jnsm-6caa998605a9eb4dc1df",
+      "year": 1768,
+      "event": "Барська конфедерація",
+      "category": "world",
+      "source": "https://www.jnsm.com.ua/h/0229N/",
+      "sources": [
+        "https://www.jnsm.com.ua/h/0229N/"
+      ]
+    }
+  ]
+}
