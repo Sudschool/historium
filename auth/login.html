@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="uk" class="historium-auth-page">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Вхід і реєстрація</title>
+  <link rel="stylesheet" href="../auth-modal.css?v=20261204-8">
+  <style>
+    @font-face {
+      font-family: 'Museo Sans Cyrl';
+      src: url('../font/MuseoSansCyrillic500.otf') format('opentype');
+      font-display: swap;
+    }
+  </style><script>if(window.parent!==window && new URLSearchParams(location.search).get('modal')==='1')document.documentElement.classList.add('auth-embedded');</script>
+</head>
+<body>
+  <main class="auth-preview"><a class="auth-back" href="../index.html">← ІСТОРІУМ · Головна</a>
+    <section class="auth-card" tabindex="-1" data-mode="login" aria-label="Вхід і реєстрація">
+      <div class="auth-switcher">
+        <div class="auth-switch-content" data-auth-switch="login">
+          <p class="auth-switch-heading">Уперше тут?</p>
+          <button type="button" class="auth-switch" data-auth-target="register" aria-controls="auth-register-panel" disabled>Створити акаунт</button>
+        </div>
+        <div class="auth-switch-content" data-auth-switch="register" inert>
+          <p class="auth-switch-heading">Уже є акаунт?</p>
+          <button type="button" class="auth-switch" data-auth-target="login" aria-controls="auth-login-panel" disabled>Увійти</button>
+        </div>
+      </div>
+
+      <!--
+        Для підключення задайте action у кожній формі відповідно до маршрутів вашого сайту.
+        Форми надсилають POST на той самий сайт. Додайте серверний CSRF-токен, якщо його вимагає ваш серверний код.
+        Поля для входу: email, password. Поля для реєстрації: name, email, password, password_confirmation.
+        Сервер перевіряє поля й сам обробляє обліковий запис, сеанс і перенаправлення після POST.
+      -->
+      <div class="auth-panel" id="auth-login-panel" data-auth-panel="login">
+        <div class="auth-panel-inner">
+          <div class="auth-panel-content">
+            <h1 class="auth-title" tabindex="-1">Вхід до кабінету</h1>
+            <form method="post" data-auth-form><fieldset class="auth-role"><legend>Я —</legend><label><input type="radio" name="position" value="teacher"> Вчитель</label><label><input type="radio" name="position" value="student" checked> Учень</label></fieldset>
+              <div class="auth-field">
+                <label for="auth-login-email">Електронна пошта</label>
+                <input id="auth-login-email" name="email" type="email" autocomplete="username" required placeholder="name@example.com" aria-describedby="auth-login-email-error">
+                <p class="auth-error" id="auth-login-email-error"></p>
+              </div>
+              <div class="auth-field">
+                <label for="auth-login-password">Пароль</label>
+                <div class="auth-password">
+                  <input id="auth-login-password" name="password" type="password" autocomplete="current-password" required aria-describedby="auth-login-password-error">
+                  <button class="auth-toggle" type="button" aria-controls="auth-login-password" aria-label="Показувати пароль" aria-pressed="false" title="Показати пароль"><span class="auth-eye" aria-hidden="true"></span></button>
+                </div>
+                <p class="auth-error" id="auth-login-password-error"></p>
+              </div>
+              <button class="auth-submit" type="submit" disabled>Увійти</button>
+              <p class="auth-status" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div class="auth-panel" id="auth-register-panel" data-auth-panel="register" inert>
+        <div class="auth-panel-inner">
+          <div class="auth-panel-content">
+            <h1 class="auth-title" tabindex="-1">Реєстрація</h1><p class="auth-hint">Самостійна реєстрація наразі вимкнена.</p>
+            <form method="post" data-auth-form><fieldset class="auth-role"><legend>Я —</legend><label><input type="radio" name="position" value="teacher"> Вчитель</label><label><input type="radio" name="position" value="student" checked> Учень</label></fieldset>
+              <div class="auth-field">
+                <label for="auth-register-name">Ім’я</label>
+                <input id="auth-register-name" name="name" type="text" autocomplete="name" required aria-describedby="auth-register-name-error">
+                <p class="auth-error" id="auth-register-name-error"></p>
+              </div>
+              <div class="auth-field">
+                <label for="auth-register-email">Електронна пошта</label>
+                <input id="auth-register-email" name="email" type="email" autocomplete="username" required placeholder="name@example.com" aria-describedby="auth-register-email-error">
+                <p class="auth-error" id="auth-register-email-error"></p>
+              </div>
+              <div class="auth-field">
+                <label for="auth-register-password">Пароль</label>
+                <div class="auth-password">
+                  <input id="auth-register-password" name="password" type="password" autocomplete="new-password" minlength="12" required aria-describedby="auth-register-hint auth-register-password-error">
+                  <button class="auth-toggle" type="button" aria-controls="auth-register-password" aria-label="Показувати пароль" aria-pressed="false" title="Показати пароль"><span class="auth-eye" aria-hidden="true"></span></button>
+                </div>
+                <p class="auth-hint" id="auth-register-hint">Щонайменше 12 символів.</p>
+                <p class="auth-error" id="auth-register-password-error"></p>
+              </div>
+              <div class="auth-field">
+                <label for="auth-register-confirm">Підтвердьте пароль</label>
+                <div class="auth-password">
+                  <input id="auth-register-confirm" name="password_confirmation" type="password" autocomplete="new-password" required aria-describedby="auth-register-confirm-error">
+                  <button class="auth-toggle" type="button" aria-controls="auth-register-confirm" aria-label="Показувати підтвердження пароля" aria-pressed="false" title="Показати пароль"><span class="auth-eye" aria-hidden="true"></span></button>
+                </div>
+                <p class="auth-error" id="auth-register-confirm-error"></p>
+              </div>
+              <button class="auth-submit" type="submit" disabled>Створити акаунт</button>
+              <p class="auth-status" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+      <noscript class="auth-nojs">Для роботи форми увімкніть JavaScript.</noscript>
+    </section>
+  </main>
+
+  <script type="module">
+    import { createAuthMotion } from '../js/auth-motion.js?v=20261204-5';
+
+    (() => {
+      const card = document.querySelector('.auth-card');
+      let submitting = false;
+      const motion = createAuthMotion(card, () => {
+        card.querySelectorAll('[aria-pressed="true"].auth-toggle').forEach(button => showPassword(button, false));
+      });
+
+      function showPassword(button, visible) {
+        const input = document.getElementById(button.getAttribute('aria-controls'));
+        input.type = visible ? 'text' : 'password';
+        button.setAttribute('aria-pressed', String(visible));
+        button.title = visible ? 'Приховати пароль' : 'Показати пароль';
+      }
+
+      card.querySelectorAll('[data-auth-target]').forEach(button => {
+        button.addEventListener('click', () => {
+          if (!submitting) motion.animate(button.dataset.authTarget);
+        });
+        button.disabled = false;
+      });
+
+      card.querySelectorAll('.auth-toggle').forEach(button => {
+        button.addEventListener('click', () => showPassword(button, button.getAttribute('aria-pressed') === 'false'));
+      });
+
+      function fieldError(field, password) {
+        if (field.name === 'name' && !field.value.trim()) return 'Введіть ім’я.';
+        if (field.type === 'email' && !field.validity.valid) return 'Введіть коректну адресу електронної пошти.';
+        if (field.name === 'password_confirmation') {
+          if (!field.value) return 'Повторіть пароль.';
+          if (field.value !== password.value) return 'Паролі мають збігатися.';
+        }
+        if (field.name === 'password') {
+          if (!field.value) return 'Введіть пароль.';
+          if (field.minLength > 0 && field.value.length < field.minLength) return 'Введіть щонайменше 12 символів.';
+        }
+        return '';
+      }
+
+      function setFieldError(field, message) {
+        document.getElementById(`${field.id}-error`).textContent = message;
+        if (message) field.setAttribute('aria-invalid', 'true');
+        else field.removeAttribute('aria-invalid');
+      }
+
+      card.querySelectorAll('[data-auth-form]').forEach(form => {
+        const fields = Array.from(form.querySelectorAll('.auth-field input'));
+        const password = form.elements.namedItem('password');
+        const confirmation = form.elements.namedItem('password_confirmation');
+        const status = form.querySelector('.auth-status');
+
+        form.addEventListener('input', event => {
+          const field = event.target;
+          if (!fields.includes(field)) return;
+          status.textContent = '';
+          if (field.hasAttribute('aria-invalid')) setFieldError(field, fieldError(field, password));
+          if (field === password && confirmation?.hasAttribute('aria-invalid')) {
+            setFieldError(confirmation, fieldError(confirmation, password));
+          }
+        });
+
+        form.addEventListener('submit', async event => {
+          event.preventDefault();
+          if (submitting || motion.moving || form.closest('[data-auth-panel]').inert) return;
+          status.textContent = '';
+          let firstInvalid;
+          for (const field of fields) {
+            const message = fieldError(field, password);
+            setFieldError(field, message);
+            if (message && !firstInvalid) firstInvalid = field;
+          }
+          if (firstInvalid) {
+            event.preventDefault();
+            firstInvalid.focus();
+            return;
+          }
+
+          const button = form.querySelector('.auth-submit');
+          submitting = true;
+          button.disabled = true;
+          card.querySelectorAll('[data-auth-target]').forEach(b => b.disabled = true);
+          try { const {submitAuth} = await import('../js/auth.js'); await submitAuth(form, status); }
+          catch { status.textContent = 'Не вдалося виконати запит. Перевірте налаштування Supabase та з’єднання.'; }
+          finally { submitting = false; button.disabled = false; card.querySelectorAll('[data-auth-target]').forEach(b => b.disabled = false); }
+        });
+
+        form.noValidate = true;
+        form.querySelector('.auth-submit').disabled = false;
+      });
+    })();
+  </script>
+<script>if(document.documentElement.classList.contains('auth-embedded')){document.addEventListener('keydown',e=>{if(e.key==='Escape')parent.postMessage('historium-close-auth',location.origin)});document.addEventListener('click',e=>{if(!e.target.closest('.auth-card'))parent.postMessage('historium-close-auth',location.origin)});}</script></body>
+</html>
